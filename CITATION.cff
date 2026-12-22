@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or the frozen folds, please cite the associated manuscript."
+title: "Leakage-controlled evaluation of genome-based antimicrobial resistance prediction"
+authors:
+  - family-names: "Algul"
+    given-names: "Enes"
+    orcid: "https://orcid.org/0000-0003-1281-053X"
+    affiliation: "Bingol University, Department of Computer Engineering"
+license: MIT
+date-released: "2026-12-22"
