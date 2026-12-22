@@ -59,4 +59,4 @@ please follow the BV-BRC terms for the data.
 
 ## Citation
 
-See `CITATION.cff`. Archived release: [Zenodo DOI after release].
+See `CITATION.cff`.
