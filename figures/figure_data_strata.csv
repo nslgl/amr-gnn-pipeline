@@ -1,0 +1,13 @@
+pair,model,clsi,CLSI,diff
+Kp cefoxitin,rule_broad/amr_class,0.951,0.646,0.30499999999999994
+Kp cefoxitin,logreg/amr_class,0.976,0.912,0.06399999999999995
+Kp cefoxitin,hgb/amr_gene,0.991,0.921,0.06999999999999995
+Kp cefoxitin,hgb/pgfam,0.966,0.884,0.08199999999999996
+Kp piperacillin_tazobactam,rule_broad/amr_class,0.943,0.721,0.22199999999999998
+Kp piperacillin_tazobactam,logreg/amr_class,0.991,0.922,0.06899999999999995
+Kp piperacillin_tazobactam,hgb/amr_gene,0.999,0.898,0.10099999999999998
+Kp piperacillin_tazobactam,hgb/pgfam,0.99,0.891,0.09899999999999998
+Kp aztreonam,rule_broad/amr_class,0.945,0.681,0.2639999999999999
+Kp aztreonam,logreg/amr_class,0.996,0.858,0.138
+Kp aztreonam,hgb/amr_gene,0.992,0.874,0.118
+Kp aztreonam,hgb/pgfam,0.987,0.852,0.135
