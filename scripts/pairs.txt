@@ -1,0 +1,23 @@
+# Hedef çiftler. Biçim:  <tür><TAB><antibiyotik>
+# 02b taramasının (70 çift, 5 tohum) sonucuna göre seçildi; gerekçe README'de.
+#
+#  Ec x cefoxitin     doygun, pos_rate 1,000, AUROC 0,702   -- tür-ötesi tekrar
+#  Kp x cefoxitin     doygun, pos_rate 0,998, AUROC 0,696   -- aynı ilaç
+#  Ec x pip/tazo      pos_rate 0,883, AUROC 0,597, n=749    -- en büyük örneklem
+#  Kp x amikacin      pos_rate 0,476, AUROC 0,768, n=723    -- aminoglikozit
+#  TB x ethambutol    pos_rate 0,280, AUROC 0,777, n=411    -- kromozomal, araç modu
+#
+# Satır başına bir çift; '#' ile başlayan satırlar yok sayılır.
+Escherichia coli	cefoxitin
+Escherichia coli	piperacillin/tazobactam
+Klebsiella pneumoniae	cefoxitin
+Klebsiella pneumoniae	amikacin
+# TB x ethambutol ÇIKARILDI: tam ölçekte TB-Profiler'ın kendi
+# kararı proje bölmesinde 0,919 veriyor ve öğrenen modeller
+# yalnızca +0,02 ekliyor. Taramadaki 0,777 soy ekseninden
+# geliyordu, ama tam ölçekte o eksen kurulamıyor (tek soy
+# hattı verinin %64'ü). Katalogun çözdüğü bir çiftte model
+# önermek savunulamaz -- taramanın engellemek için var olduğu
+# hatanın ta kendisi.
+# Mycobacterium tuberculosis	ethambutol
+Klebsiella pneumoniae	nitrofurantoin

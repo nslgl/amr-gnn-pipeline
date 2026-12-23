@@ -1,0 +1,13 @@
+# Parti 2 -- genişlik için eklenen çiftler. Seçim kuralı SONUÇLARA bakmadan, mekanik:
+#   (1) tarama (02b) hedef=True,  (2) n >= 300,  (3) min(n_R, n_S) >= 50,  (4) parti 1'de yok.
+# Kp çiftleri tarama tablosundan (n, n_R) doğrulandı; Ec amoxicillin/clavulanic acid için
+# n=417 biliniyor ama sınıf sayısı 03 çıktısında kontrol edilir: min sınıf < 50 ise DÜŞÜR.
+# Elenenler: Kp cefuroxime (S=37), Kp nitrofurantoin (parti 1'de, n=214), Kp amox/clav (n=210),
+#   Ec imipenem (n=270), Kp colistin (n=79).
+# Tür çeşitliliği hâlâ dar (Ec+Kp); yeni tür eklemek AMRFinderPlus koşusu gerektirir (Faz 3).
+Klebsiella pneumoniae	piperacillin/tazobactam
+Klebsiella pneumoniae	aztreonam
+Klebsiella pneumoniae	ampicillin/sulbactam
+Klebsiella pneumoniae	tetracycline
+Klebsiella pneumoniae	tigecycline
+Escherichia coli	amoxicillin/clavulanic acid
