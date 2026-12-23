@@ -1,0 +1,169 @@
+== SISTEM ==
+OS: Windows-10-10.0.26300-SP0
+Python: 3.9.21  (C:\Users\PC1\.conda\envs\e_env\python.exe)
+CPU: 13th Gen Intel(R) Core(TM) i9-13900KF
+Cekirdek/mantiksal: 24 / 32
+RAM (GB): 127,8
+GPU: Microsoft Remote Display Adapter; NVIDIA GeForce RTX 4090
+
+== PYTHON PAKETLERI ==
+numpy: 1.26.4
+pandas: 2.2.3
+scipy: 1.13.1
+sklearn: 1.6.1
+matplotlib: 3.9.4
+joblib: 1.4.2
+torch: 2.5.1+cu121
+torch_geometric: 2.6.1
+pyarrow: 20.0.0
+statsmodels: 0.14.5
+
+== ARACLAR (bu makinede) ==
+amrfinder: bu makinede yok
+tb-profiler: bu makinede yok
+kmc: bu makinede yok
+jellyfish: bu makinede yok
+checkm: bu makinede yok
+
+== PROJEDE SURUM IZLERI (AMRFinderPlus / TB-Profiler / protokol) ==
+  data\genomes\escherichia_coli__amoxicillin_clavulanic_acid\features\versions.json
+  data\genomes\escherichia_coli__cefoxitin\features\versions.json
+  data\genomes\escherichia_coli__piperacillin_tazobactam\features\versions.json
+  data\genomes\features\tool_versions.json
+  data\genomes\klebsiella_pneumoniae__amikacin\features\versions.json
+  data\genomes\klebsiella_pneumoniae__ampicillin_sulbactam\features\versions.json
+  data\genomes\klebsiella_pneumoniae__aztreonam\features\versions.json
+  data\genomes\klebsiella_pneumoniae__cefoxitin\features\versions.json
+  data\genomes\klebsiella_pneumoniae__nitrofurantoin\features\versions.json
+  data\genomes\klebsiella_pneumoniae__piperacillin_tazobactam\features\versions.json
+  data\genomes\klebsiella_pneumoniae__tetracycline\features\versions.json
+  data\genomes\klebsiella_pneumoniae__tigecycline\features\versions.json
+  data\genomes\mycobacterium_tuberculosis__ethambutol\features\versions.json
+  tests\test_tool_versions.py
+  surum_bilgisi.py
+  data\genomes\escherichia_coli__amoxicillin_clavulanic_acid\splits\protocol.json
+  data\genomes\escherichia_coli__cefoxitin\splits\protocol.json
+  data\genomes\escherichia_coli__piperacillin_tazobactam\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__amikacin\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__ampicillin_sulbactam\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__aztreonam\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__cefoxitin\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__nitrofurantoin\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__piperacillin_tazobactam\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__tetracycline\splits\protocol.json
+  data\genomes\klebsiella_pneumoniae__tigecycline\splits\protocol.json
+  data\genomes\mycobacterium_tuberculosis__ethambutol\splits\protocol.json
+
+== conda ortami ==
+# This file may be used to create an environment using:
+# $ conda create --name <env> --file <this file>
+# platform: win-64
+absl-py=2.1.0=pypi_0
+aiohappyeyeballs=2.5.0=pypi_0
+aiohttp=3.11.13=pypi_0
+aiosignal=1.3.2=pypi_0
+alembic=1.16.4=pypi_0
+annotated-types=0.7.0=pypi_0
+anyio=4.6.2=py39haa95532_0
+argon2-cffi=21.3.0=pyhd3eb1b0_0
+argon2-cffi-bindings=21.2.0=py39h827c3e9_1
+asttokens=2.0.5=pyhd3eb1b0_0
+astunparse=1.6.3=pypi_0
+async-lru=2.0.4=py39haa95532_0
+async-timeout=5.0.1=pypi_0
+asyncio-atexit=1.0.1=pypi_0
+attrs=24.3.0=py39haa95532_0
+awscli=1.44.87=pypi_0
+babel=2.11.0=py39haa95532_0
+backcall=0.2.0=pyhd3eb1b0_0
+beautifulsoup4=4.12.3=py39haa95532_0
+beliefmatching=0.2.0=pypi_0
+blas=1.0=mkl
+bleach=6.2.0=py39haa95532_0
+botocore=1.42.97=pypi_0
+brotli-python=1.0.9=py39h5da7b33_9
+ca-certificates=2024.12.31=haa95532_0
+cachetools=5.5.0=pypi_0
+catboost=1.2.8=pypi_0
+certifi=2024.12.14=py39haa95532_0
+cffi=1.17.1=py39h827c3e9_1
+charset-normalizer=3.3.2=pyhd3eb1b0_0
+click=8.1.8=pypi_0
+cloudpickle=3.1.1=pypi_0
+cmake=4.0.2=pypi_0
+colorama=0.4.6=py39haa95532_0
+colorlog=6.9.0=pypi_0
+comm=0.2.1=py39haa95532_0
+contourpy=1.3.0=pypi_0
+cramjam=2.10.0=pypi_0
+cuda-cccl=12.4.127=0
+cuda-cudart=11.8.89=0
+cuda-cudart-dev=11.8.89=0
+cuda-cupti=11.8.87=0
+cuda-libraries=11.8.0=0
+cuda-libraries-dev=11.8.0=0
+cuda-nvrtc=11.8.89=0
+cuda-nvrtc-dev=11.8.89=0
+cuda-nvtx=11.8.86=0
+cuda-profiler-api=12.4.127=0
+cuda-runtime=11.8.0=0
+cudatoolkit=11.2.2=h7d7167e_13
+cudnn=8.1.0.77=h3e0f4f4_0
+cycler=0.12.1=pypi_0
+dask=2024.8.0=pypi_0
+debugpy=1.8.11=py39h5da7b33_0
+decorator=5.1.1=pyhd3eb1b0_0
+defusedxml=0.7.1=pyhd3eb1b0_0
+deprecated=1.3.1=pypi_0
+docutils=0.19=pypi_0
+e3nn=0.6.0=pypi_0
+et-xmlfile=2.0.0=pypi_0
+eval-type-backport=0.2.2=pypi_0
+exceptiongroup=1.2.0=py39haa95532_0
+executing=0.8.3=pyhd3eb1b0_0
+fastparquet=2024.11.0=pypi_0
+filelock=3.16.1=pypi_0
+flatbuffers=24.12.23=pypi_0
+fonttools=4.55.3=pypi_0
+freetype=2.12.1=ha860e81_0
+frozenlist=1.5.0=pypi_0
+fsspec=2024.12.0=pypi_0
+gast=0.4.0=pypi_0
+giflib=5.2.2=h7edc060_0
+gitdb=4.0.12=pypi_0
+gitpython=3.1.45=pypi_0
+gmpy2=2.1.2=py39h7f96b67_0
+google-auth=2.37.0=pypi_0
+google-auth-oauthlib=1.0.0=pypi_0
+google-pasta=0.2.0=pypi_0
+googleapis-common-protos=1.75.0=pypi_0
+gputil=1.4.0=pypi_0
+greenlet=3.2.4=pypi_0
+grpcio=1.69.0=pypi_0
+h11=0.16.0=pypi_0
+h5py=3.12.1=pypi_0
+httpcore=1.0.9=pypi_0
+httpx=0.27.0=py39haa95532_0
+huggingface-hub=0.29.1=pypi_0
+icu=73.1=h6c2663c_0
+idna=3.7=py39haa95532_0
+imageio=2.37.0=pypi_0
+imbalanced-learn=0.12.4=pypi_0
+imblearn=0.0=pypi_0
+importlib-metadata=8.5.0=py39haa95532_0
+importlib-resources=6.5.2=pypi_0
+importlib_metadata=8.5.0=hd3eb1b0_0
+iniconfig=2.1.0=pypi_0
+intel-openmp=2023.1.0=h59b6b97_46320
+ipykernel=6.29.5=py39haa95532_0
+ipython=8.15.0=py39haa95532_0
+ipywidgets=8.1.5=py39haa95532_0
+jedi=0.19.2=py39haa95532_0
+jinja2=3.1.4=py39haa95532_1
+jmespath=1.1.0=pypi_0
+joblib=1.4.2=pypi_0
+jpeg=9e=h827c3e9_3
+json5=0.9.25=py39haa95532_0
+jsonschema=4.23.0=py39haa95532_0
+jsonschema-specifications=2023.7.1=py39haa95532_0
+jupyter=1.0.
