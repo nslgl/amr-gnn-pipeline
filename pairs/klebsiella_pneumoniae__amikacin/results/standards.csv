@@ -1,0 +1,135 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__amikacin,standart_ham,kural,CLSI,477,112,112,0.235,0.76,0.712,0.8,
+klebsiella_pneumoniae__amikacin,standart_ham,kural,bilinmiyor,101,40,40,0.396,0.677,0.579,0.768,
+klebsiella_pneumoniae__amikacin,standart_ham,kural,clsi,74,6,6,0.081,0.936,0.883,0.986,
+klebsiella_pneumoniae__amikacin,standart_ham,kural,EUCAST,64,27,27,0.422,0.678,0.56,0.798,
+klebsiella_pneumoniae__amikacin,standart_ham,kural,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_ham,genom_büyüklüğü,CLSI,477,112,112,0.235,0.783,0.739,0.826,
+klebsiella_pneumoniae__amikacin,standart_ham,genom_büyüklüğü,bilinmiyor,101,40,40,0.396,0.669,0.569,0.786,
+klebsiella_pneumoniae__amikacin,standart_ham,genom_büyüklüğü,clsi,74,6,6,0.081,0.723,0.495,0.929,
+klebsiella_pneumoniae__amikacin,standart_ham,genom_büyüklüğü,EUCAST,64,27,27,0.422,0.78,0.661,0.881,
+klebsiella_pneumoniae__amikacin,standart_ham,genom_büyüklüğü,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2017,243,23,23,0.095,0.738,0.623,0.82,
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,bilinmiyor,177,68,68,0.384,0.76,0.698,0.823,
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2020,158,22,22,0.139,0.741,0.644,0.83,
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2024,41,32,9,0.78,0.743,0.522,0.927,
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2014,22,7,7,0.318,0.457,0.206,0.74,
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2017,243,23,23,0.095,0.722,0.652,0.78,
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,bilinmiyor,177,68,68,0.384,0.72,0.633,0.795,
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2020,158,22,22,0.139,0.782,0.697,0.877,
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2024,41,32,9,0.78,0.757,0.585,0.894,
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2014,22,7,7,0.318,0.714,0.474,0.896,
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,yöntem,kural,broth_dilution,578,132,132,0.228,0.806,0.77,0.843,
+klebsiella_pneumoniae__amikacin,yöntem,kural,disk_diffusion,101,52,49,0.515,0.557,0.45,0.652,
+klebsiella_pneumoniae__amikacin,yöntem,kural,mic_unspecified,43,5,5,0.116,0.868,0.727,0.988,
+klebsiella_pneumoniae__amikacin,yöntem,kural,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,yöntem,genom_büyüklüğü,broth_dilution,578,132,132,0.228,0.77,0.723,0.807,
+klebsiella_pneumoniae__amikacin,yöntem,genom_büyüklüğü,disk_diffusion,101,52,49,0.515,0.685,0.578,0.793,
+klebsiella_pneumoniae__amikacin,yöntem,genom_büyüklüğü,mic_unspecified,43,5,5,0.116,0.558,0.306,0.822,
+klebsiella_pneumoniae__amikacin,yöntem,genom_büyüklüğü,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,standart,kural,CLSI,551,118,118,0.214,0.775,0.731,0.814,
+klebsiella_pneumoniae__amikacin,standart,kural,bilinmiyor,101,40,40,0.396,0.677,0.579,0.768,
+klebsiella_pneumoniae__amikacin,standart,kural,EUCAST,71,31,31,0.437,0.669,0.543,0.777,
+klebsiella_pneumoniae__amikacin,standart,genom_büyüklüğü,CLSI,551,118,118,0.214,0.774,0.735,0.818,
+klebsiella_pneumoniae__amikacin,standart,genom_büyüklüğü,bilinmiyor,101,40,40,0.396,0.669,0.569,0.786,
+klebsiella_pneumoniae__amikacin,standart,genom_büyüklüğü,EUCAST,71,31,31,0.437,0.773,0.649,0.88,
+klebsiella_pneumoniae__amikacin,ülke,kural,USA,338,24,24,0.071,0.811,0.733,0.878,
+klebsiella_pneumoniae__amikacin,ülke,kural,Colombia,100,43,43,0.43,0.657,0.563,0.75,
+klebsiella_pneumoniae__amikacin,ülke,kural,Saudi Arabia,81,67,14,0.827,0.7,0.529,0.848,
+klebsiella_pneumoniae__amikacin,ülke,kural,Italy,32,21,11,0.656,0.673,0.517,0.839,
+klebsiella_pneumoniae__amikacin,ülke,kural,Vietnam,25,5,5,0.2,0.76,0.499,0.977,
+klebsiella_pneumoniae__amikacin,ülke,kural,Nepal,19,10,9,0.526,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,kural,Australia,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Nigeria,15,1,1,0.067,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,kural,Thailand,12,1,1,0.083,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,kural,Spain,11,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Greece,9,6,3,0.667,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,kural,Barbados,9,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Saint Kitts,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Ghana,7,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,bilinmiyor,5,5,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Dominica,5,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Pakistan,5,4,1,0.8,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,kural,Trinidad,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Ireland,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Saint Lucia,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Belize,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,India,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Brazil,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,China,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Lebanon,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Sweden,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,kural,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,USA,338,24,24,0.071,0.667,0.586,0.749,
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Colombia,100,43,43,0.43,0.786,0.69,0.883,
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Saudi Arabia,81,67,14,0.827,0.719,0.564,0.84,
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Italy,32,21,11,0.656,0.61,0.414,0.802,
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Vietnam,25,5,5,0.2,0.35,0.079,0.668,
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Nepal,19,10,9,0.526,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Australia,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Nigeria,15,1,1,0.067,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Thailand,12,1,1,0.083,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Spain,11,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Greece,9,6,3,0.667,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Barbados,9,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Saint Kitts,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Ghana,7,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,bilinmiyor,5,5,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Dominica,5,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Pakistan,5,4,1,0.8,,,,n<20
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Trinidad,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Ireland,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Saint Lucia,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Belize,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,India,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Brazil,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,China,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Lebanon,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Sweden,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,bilinmiyor,308,102,102,0.331,0.77,0.717,0.811,
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2014.0,129,20,20,0.155,0.701,0.572,0.813,
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2013.0,91,22,22,0.242,0.791,0.665,0.891,
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2015.0,78,12,12,0.154,0.635,0.487,0.779,
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2012.0,59,9,9,0.153,0.776,0.619,0.904,
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2016.0,26,10,10,0.385,0.847,0.669,0.97,
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2017.0,16,9,7,0.562,,,,n<20
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2011.0,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2021.0,5,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2023.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2006.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2007.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,2008.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,bilinmiyor,308,102,102,0.331,0.761,0.708,0.821,
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2014.0,129,20,20,0.155,0.744,0.64,0.833,
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2013.0,91,22,22,0.242,0.717,0.591,0.815,
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2015.0,78,12,12,0.154,0.691,0.505,0.842,
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2012.0,59,9,9,0.153,0.951,0.869,1.0,
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2016.0,26,10,10,0.385,0.844,0.676,0.994,
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2017.0,16,9,7,0.562,,,,n<20
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2011.0,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2021.0,5,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2023.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2006.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2007.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,2008.0,1,0,0,0.0,,,,tek sınıflı

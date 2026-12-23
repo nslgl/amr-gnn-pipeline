@@ -1,0 +1,386 @@
+genome_id,pheno,y,grp_st,grp_project,country,year,deposit_order,fold_random_s0,fold_random_s1,fold_random_s2,fold_random_s3,fold_random_s4,fold_st_s0,fold_st_s1,fold_st_s2,fold_st_s3,fold_st_s4,fold_method_s0,fold_method_s1,fold_method_s2,fold_method_s3,fold_method_s4,split_temporal
+562.144158,R,1,MLST.ecoli_achtman_4.4093,PRJEB19435,Ireland,,144158,3,2,1,0,0,4,2,1,0,3,3,2,3,1,1,na
+562.144167,R,1,MLST.ecoli_achtman_4.1722,PRJEB19435,Ireland,,144167,4,1,2,4,1,1,3,4,2,0,3,2,3,1,1,na
+562.144168,R,1,MLST.ecoli_achtman_4.131,PRJEB19435,Ireland,,144168,0,1,4,4,3,4,1,3,4,0,3,2,3,1,1,na
+562.144178,R,1,MLST.ecoli_achtman_4.131,PRJEB19435,Ireland,,144178,0,0,0,0,3,4,1,3,4,0,3,2,3,1,1,na
+562.144186,R,1,MLST.ecoli_achtman_4.1049,PRJEB19435,Ireland,,144186,1,1,4,4,0,2,2,3,2,1,3,2,3,1,1,na
+562.144188,R,1,MLST.ecoli_achtman_4.3056,PRJEB19435,Ireland,,144188,3,4,0,3,1,2,4,2,4,0,3,2,3,1,1,na
+562.144202,R,1,MLST.ecoli_achtman_4.46,PRJEB19435,Ireland,,144202,4,2,3,1,0,2,0,2,0,3,3,2,3,1,1,na
+562.144214,R,1,MLST.ecoli_achtman_4.5778,PRJEB24087,Ireland,,144214,3,0,1,2,0,0,1,4,0,1,3,2,3,1,1,na
+562.144218,R,1,MLST.ecoli_achtman_4.2083,PRJEB24087,Ireland,,144218,1,4,0,1,0,4,2,2,2,0,3,2,3,1,1,na
+562.144226,R,1,MLST.ecoli_achtman_4.8820,PRJEB24087,Ireland,,144226,3,4,3,0,2,0,1,3,1,1,3,2,3,1,1,na
+562.144228,R,1,MLST.ecoli_achtman_4.399,PRJEB24087,Ireland,,144228,2,2,0,0,0,1,4,1,3,4,3,2,3,1,1,na
+562.144231,R,1,MLST.ecoli_achtman_4.1316,PRJEB24087,Ireland,,144231,3,4,3,4,3,4,4,1,1,1,3,2,3,1,1,na
+562.144266,R,1,MLST.ecoli_achtman_4.336,PRJEB24087,Ireland,,144266,1,4,1,1,2,1,0,0,2,2,3,2,3,1,1,na
+562.144280,R,1,MLST.ecoli_achtman_4.10,PRJEB24087,Ireland,,144280,3,2,0,4,0,4,0,4,4,0,3,2,3,1,1,na
+562.144286,R,1,MLST.ecoli_achtman_4.636,PRJEB24087,Ireland,,144286,0,1,0,0,1,4,0,4,1,1,3,2,3,1,1,na
+562.144301,R,1,MLST.ecoli_achtman_4.401,PRJEB24087,Ireland,,144301,4,1,4,2,1,3,0,2,2,2,3,2,3,1,1,na
+562.144305,R,1,MLST.ecoli_achtman_4.167,PRJEB24087,Ireland,,144305,3,1,2,3,1,0,4,4,4,2,3,2,3,1,1,na
+562.144307,R,1,MLST.ecoli_achtman_4.3221,PRJEB24087,Ireland,,144307,3,1,3,4,0,4,4,4,1,0,3,2,3,1,1,na
+562.144316,R,1,MLST.ecoli_achtman_4.348,PRJEB24087,Ireland,,144316,0,0,0,3,0,4,2,4,0,1,3,2,3,1,1,na
+562.144324,R,1,MLST.ecoli_achtman_4.4981,PRJEB24087,Ireland,,144324,0,1,4,3,2,1,2,3,4,0,3,2,3,1,1,na
+562.144328,R,1,MLST.ecoli_achtman_4.131,PRJEB24087,Ireland,,144328,2,4,4,1,0,4,1,3,4,0,3,2,3,1,1,na
+562.144329,R,1,MLST.ecoli_achtman_4.410,PRJEB24087,Ireland,,144329,0,2,3,0,0,0,1,4,3,1,3,2,3,1,1,na
+562.144330,R,1,MLST.ecoli_achtman_4.38,PRJEB24087,Ireland,,144330,4,3,0,2,3,1,2,4,4,3,3,2,3,1,1,na
+562.144978,S,0,MLST.ecoli_achtman_4.753,PRJEB54735,Portugal,2020.0,144978,0,4,3,3,2,4,0,3,2,2,1,0,1,0,3,test
+562.144985,S,0,MLST.ecoli_achtman_4.793,PRJEB54735,Portugal,2021.0,144985,2,3,0,1,2,0,0,3,0,2,1,0,1,0,3,test
+562.144994,S,0,MLST.ecoli_achtman_4.328,PRJEB54735,Portugal,2019.0,144994,2,1,4,4,1,2,0,3,0,1,1,0,1,0,3,test
+562.144997,S,0,MLST.ecoli_achtman_4.442,PRJEB54735,Portugal,2020.0,144997,4,2,2,0,1,2,2,3,0,4,1,0,1,0,3,test
+562.145003,S,0,MLST.ecoli_achtman_4.13,PRJEB54735,Portugal,2020.0,145003,1,3,0,2,1,2,2,3,3,4,1,0,1,0,3,test
+562.145007,S,0,MLST.ecoli_achtman_4.101,PRJEB54735,Portugal,2021.0,145007,4,3,2,2,0,4,0,2,0,3,1,0,1,0,3,test
+562.145032,S,0,MLST.ecoli_achtman_4.2086,PRJEB54735,Portugal,2019.0,145032,2,0,3,1,4,2,3,4,0,2,1,0,1,0,3,test
+562.145034,S,0,MLST.ecoli_achtman_4.442,PRJEB54735,Portugal,2020.0,145034,1,1,2,1,4,2,2,3,0,4,1,0,1,0,3,test
+562.145035,S,0,st_tekil_562.145035,PRJEB54735,Portugal,2020.0,145035,0,0,3,0,0,2,0,0,2,4,1,0,1,0,3,test
+562.145043,S,0,MLST.ecoli_achtman_4.446,PRJEB54735,Portugal,2019.0,145043,2,4,4,2,2,3,4,4,0,2,1,0,1,0,3,test
+562.145046,S,0,MLST.ecoli_achtman_4.641,PRJEB54735,Portugal,2020.0,145046,0,2,2,2,3,2,3,4,4,0,1,0,1,0,3,test
+562.145383,R,1,MLST.ecoli_achtman_4.38,PRJNA273513,Canada,2006.0,145383,1,0,2,1,3,1,2,4,4,3,3,2,3,1,1,train
+562.145394,R,1,MLST.ecoli_achtman_4.155,PRJNA273513,Canada,2006.0,145394,0,4,1,0,1,2,4,2,3,1,3,2,3,1,1,train
+562.145396,R,1,MLST.ecoli_achtman_4.38,PRJNA273513,Canada,2006.0,145396,0,1,3,2,0,1,2,4,4,3,3,2,3,1,1,train
+562.145425,R,1,MLST.ecoli_achtman_4.38,PRJNA273513,Canada,2006.0,145425,2,2,2,1,4,1,2,4,4,3,3,2,3,1,1,train
+562.145430,R,1,MLST.ecoli_achtman_4.155,PRJNA273513,Canada,2006.0,145430,4,1,1,3,2,2,4,2,3,1,3,2,3,1,1,train
+562.145431,R,1,MLST.ecoli_achtman_4.155,PRJNA273513,Canada,2006.0,145431,4,2,3,3,4,2,4,2,3,1,3,2,3,1,1,train
+562.145443,S,0,MLST.ecoli_achtman_4.10,PRJNA273513,Canada,2009.0,145443,0,0,3,0,0,4,0,4,4,0,3,2,3,1,1,train
+562.145821,S,0,MLST.ecoli_achtman_4.404,PRJNA273513,Canada,1999.0,145821,4,1,3,3,3,2,4,3,4,2,3,2,3,1,1,train
+562.22436,R,1,MLST.ecoli_achtman_4.5375,PRJEB4681,United Kingdom,2007.0,22436,4,1,0,2,0,2,4,3,2,3,3,2,3,1,1,train
+562.22441,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2007.0,22441,1,4,4,3,4,2,1,1,2,4,3,2,3,1,1,train
+562.22443,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2007.0,22443,2,4,1,0,0,2,1,1,2,4,3,2,3,1,1,train
+562.22457,R,1,MLST.ecoli_achtman_4.648,PRJEB4681,United Kingdom,2007.0,22457,2,3,0,2,0,1,1,4,2,2,3,2,3,1,1,train
+562.22466,S,0,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2007.0,22466,3,2,2,3,4,2,4,4,3,2,3,2,3,1,1,train
+562.22479,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2007.0,22479,3,2,1,2,3,4,1,3,4,0,3,2,3,1,1,train
+562.22481,R,1,MLST.ecoli_achtman_4.648,PRJEB4681,United Kingdom,2007.0,22481,4,0,3,0,3,1,1,4,2,2,3,2,3,1,1,train
+562.22483,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2007.0,22483,2,3,4,0,1,4,1,3,4,0,3,2,3,1,1,train
+562.22523,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2008.0,22523,4,2,1,3,3,2,1,1,2,4,3,2,3,1,1,train
+562.22532,S,0,MLST.ecoli_achtman_4.144,PRJEB4681,United Kingdom,2008.0,22532,2,0,0,2,4,4,4,2,1,2,3,2,3,1,1,train
+562.22537,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2008.0,22537,0,0,2,0,1,2,1,1,2,4,3,2,3,1,1,train
+562.22548,R,1,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2009.0,22548,1,4,4,0,3,2,4,4,3,2,3,2,3,1,1,train
+562.22573,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2009.0,22573,2,1,1,0,2,1,2,4,0,2,3,2,3,1,1,train
+562.22574,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2009.0,22574,1,1,0,3,1,2,1,1,2,4,3,2,3,1,1,train
+562.22579,R,1,MLST.ecoli_achtman_4.5253,PRJEB4681,United Kingdom,2009.0,22579,3,3,4,2,2,3,0,4,2,1,3,2,3,1,1,train
+562.22580,S,0,MLST.ecoli_achtman_4.357,PRJEB4681,United Kingdom,2009.0,22580,3,1,4,0,1,2,0,2,1,0,3,2,3,1,1,train
+562.22597,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2009.0,22597,3,1,4,1,2,4,1,3,4,0,3,2,3,1,1,train
+562.22608,S,0,MLST.ecoli_achtman_4.5576,PRJEB4681,United Kingdom,2009.0,22608,4,3,1,4,1,0,1,2,1,0,3,2,3,1,1,train
+562.22621,S,0,MLST.ecoli_achtman_4.1618,PRJEB4681,United Kingdom,2010.0,22621,0,1,2,4,4,4,4,3,4,2,3,2,3,1,1,train
+562.22631,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2010.0,22631,4,1,4,2,2,4,1,3,4,0,3,2,3,1,1,train
+562.22635,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2010.0,22635,2,4,1,3,4,4,1,3,4,0,3,2,3,1,1,train
+562.22640,S,0,MLST.ecoli_achtman_4.10,PRJEB4681,United Kingdom,2010.0,22640,4,2,3,3,2,4,0,4,4,0,3,2,3,1,1,train
+562.22645,S,0,MLST.ecoli_achtman_4.420,PRJEB4681,United Kingdom,2010.0,22645,4,0,3,2,1,2,0,2,2,1,3,2,3,1,1,train
+562.22650,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2010.0,22650,1,1,1,4,2,4,1,3,4,0,3,2,3,1,1,train
+562.22651,S,0,MLST.ecoli_achtman_4.453,PRJEB4681,United Kingdom,2010.0,22651,1,2,1,1,1,0,0,2,1,1,3,2,3,1,1,train
+562.22655,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2010.0,22655,0,3,0,0,3,4,1,3,4,0,3,2,3,1,1,train
+562.22675,S,0,MLST.ecoli_achtman_4.5585,PRJEB4681,United Kingdom,2011.0,22675,1,4,0,0,1,1,2,4,4,0,3,2,3,1,1,train
+562.22705,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2011.0,22705,0,0,0,4,3,1,2,4,0,2,3,2,3,1,1,train
+562.22706,S,0,MLST.ecoli_achtman_4.14,PRJEB4681,United Kingdom,2010.0,22706,2,3,3,0,1,0,2,1,4,3,3,2,3,1,1,train
+562.22710,S,0,MLST.ecoli_achtman_4.5351,PRJEB4681,United Kingdom,2010.0,22710,4,1,3,2,4,3,0,2,0,2,3,2,3,1,1,train
+562.22718,S,0,MLST.ecoli_achtman_4.5640,PRJEB4681,United Kingdom,2011.0,22718,2,4,4,2,3,4,2,4,4,1,3,2,3,1,1,train
+562.22720,S,0,MLST.ecoli_achtman_4.5589,PRJEB4681,United Kingdom,2011.0,22720,1,2,2,1,3,2,0,2,4,3,3,2,3,1,1,train
+562.22729,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2011.0,22729,1,2,2,2,0,1,2,4,0,2,3,2,3,1,1,train
+562.22735,R,1,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2011.0,22735,2,3,0,3,0,2,4,4,3,2,3,2,3,1,1,train
+562.22748,S,0,MLST.ecoli_achtman_4.127,PRJEB4681,United Kingdom,2012.0,22748,1,4,3,4,2,1,2,0,0,3,3,2,3,1,1,test
+562.22753,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2012.0,22753,3,0,4,2,0,1,2,4,0,2,3,2,3,1,1,test
+562.22755,S,0,MLST.ecoli_achtman_4.5494,PRJEB4681,United Kingdom,2012.0,22755,3,0,2,0,1,0,1,1,1,3,3,2,3,1,1,test
+562.22756,S,0,MLST.ecoli_achtman_4.127,PRJEB4681,United Kingdom,2012.0,22756,1,3,4,1,2,1,2,0,0,3,3,2,3,1,1,test
+562.22766,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2012.0,22766,4,3,3,1,3,1,2,4,0,2,3,2,3,1,1,test
+562.22778,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2012.0,22778,2,2,3,1,3,4,1,3,4,0,3,2,3,1,1,test
+562.22780,S,0,MLST.ecoli_achtman_4.155,PRJEB4681,United Kingdom,2012.0,22780,0,4,3,0,2,2,4,2,3,1,3,2,3,1,1,test
+562.22783,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2012.0,22783,1,3,2,3,2,4,1,3,4,0,3,2,3,1,1,test
+562.22789,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2012.0,22789,4,3,3,0,3,1,2,4,0,2,3,2,3,1,1,test
+562.22791,S,0,MLST.ecoli_achtman_4.1170,PRJEB4681,United Kingdom,2012.0,22791,3,3,1,3,0,1,0,3,4,0,3,2,3,1,1,test
+562.22793,R,1,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2012.0,22793,2,3,1,0,3,1,2,4,0,2,3,2,3,1,1,test
+562.22807,S,0,MLST.ecoli_achtman_4.457,PRJEB4681,United Kingdom,2012.0,22807,4,0,4,0,1,2,2,3,2,0,3,2,3,1,1,test
+562.22808,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2012.0,22808,4,4,3,2,3,1,2,4,0,2,3,2,3,1,1,test
+562.22811,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2012.0,22811,1,3,4,4,2,4,1,3,4,0,3,2,3,1,1,test
+562.22816,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2012.0,22816,1,2,1,2,3,2,1,1,2,4,3,2,3,1,1,test
+562.22819,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2012.0,22819,2,0,3,3,0,2,1,1,2,4,3,2,3,1,1,test
+562.22821,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2012.0,22821,0,2,3,3,2,4,1,3,4,0,3,2,3,1,1,test
+562.22829,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2001.0,22829,1,0,1,4,1,2,1,1,2,4,2,3,2,3,0,train
+562.22833,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2001.0,22833,1,3,3,4,3,2,1,1,2,4,2,3,2,3,0,train
+562.22843,S,0,MLST.ecoli_achtman_4.155,PRJEB4681,United Kingdom,2001.0,22843,3,2,4,2,1,2,4,2,3,1,2,3,2,3,0,train
+562.22858,S,0,MLST.ecoli_achtman_4.10,PRJEB4681,United Kingdom,2001.0,22858,1,3,4,1,1,4,0,4,4,0,2,3,2,3,0,train
+562.22861,S,0,MLST.ecoli_achtman_4.1257,PRJEB4681,United Kingdom,2001.0,22861,4,4,0,3,4,2,0,4,2,0,2,3,2,3,0,train
+562.22884,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2001.0,22884,3,3,1,4,0,2,1,1,2,4,2,3,2,3,0,train
+562.22930,R,1,MLST.ecoli_achtman_4.711,PRJEB4681,United Kingdom,2002.0,22930,1,2,2,4,4,1,2,2,0,0,2,3,2,3,0,train
+562.22944,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2002.0,22944,4,4,0,0,0,2,1,1,2,4,2,3,2,3,0,train
+562.22960,R,1,MLST.ecoli_achtman_4.5630,PRJEB4681,United Kingdom,2002.0,22960,0,1,3,2,0,4,1,3,0,1,2,3,2,3,0,train
+562.22969,S,0,MLST.ecoli_achtman_4.79,PRJEB4681,United Kingdom,2002.0,22969,0,1,4,1,1,4,4,4,4,3,2,3,2,3,0,train
+562.22980,S,0,MLST.ecoli_achtman_4.141,PRJEB4681,United Kingdom,2002.0,22980,1,0,1,0,2,4,2,2,2,3,2,3,2,3,0,train
+562.22981,S,0,MLST.ecoli_achtman_4.420,PRJEB4681,United Kingdom,2002.0,22981,4,4,3,4,4,2,0,2,2,1,2,3,2,3,0,train
+562.22988,S,0,MLST.ecoli_achtman_4.1001,PRJEB4681,United Kingdom,2002.0,22988,3,3,1,4,2,2,1,4,4,3,2,3,2,3,0,train
+562.22993,S,0,MLST.ecoli_achtman_4.420,PRJEB4681,United Kingdom,2002.0,22993,0,2,2,4,0,2,0,2,2,1,2,3,2,3,0,train
+562.23000,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2003.0,23000,2,2,2,3,3,2,1,1,2,4,2,3,2,3,0,train
+562.23017,S,0,MLST.ecoli_achtman_4.62,PRJEB4681,United Kingdom,2003.0,23017,4,1,1,3,4,4,4,4,4,3,2,3,2,3,0,train
+562.23025,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2003.0,23025,1,4,0,2,0,4,1,3,4,0,2,3,2,3,0,train
+562.23044,S,0,MLST.ecoli_achtman_4.685,PRJEB4681,United Kingdom,2003.0,23044,2,1,4,1,1,1,1,2,4,0,2,3,2,3,0,train
+562.23048,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2003.0,23048,2,0,1,0,0,1,2,4,0,2,2,3,2,3,0,train
+562.23049,S,0,MLST.ecoli_achtman_4.405,PRJEB4681,United Kingdom,2003.0,23049,1,3,0,3,1,4,4,2,0,0,2,3,2,3,0,train
+562.23053,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2003.0,23053,2,3,4,3,1,4,1,3,4,0,2,3,2,3,0,train
+562.23063,S,0,MLST.ecoli_achtman_4.117,PRJEB4681,United Kingdom,2003.0,23063,4,0,4,3,2,0,2,4,2,4,2,3,2,3,0,train
+562.23067,S,0,MLST.ecoli_achtman_4.405,PRJEB4681,United Kingdom,2003.0,23067,4,2,1,4,1,4,4,2,0,0,2,3,2,3,0,train
+562.23075,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2003.0,23075,3,0,2,0,4,1,2,4,0,2,2,3,2,3,0,train
+562.23089,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2004.0,23089,4,1,4,2,3,2,1,1,2,4,2,3,2,3,0,train
+562.23105,S,0,MLST.ecoli_achtman_4.144,PRJEB4681,United Kingdom,2004.0,23105,4,2,1,2,1,4,4,2,1,2,2,3,2,3,0,train
+562.23108,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2004.0,23108,2,4,2,1,3,4,1,3,4,0,2,3,2,3,0,train
+562.23109,S,0,MLST.ecoli_achtman_4.80,PRJEB4681,United Kingdom,2004.0,23109,1,4,3,2,2,0,0,1,1,3,2,3,2,3,0,train
+562.23112,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2004.0,23112,2,4,3,4,0,4,1,3,4,0,2,3,2,3,0,train
+562.23114,S,0,MLST.ecoli_achtman_4.567,PRJEB4681,United Kingdom,2004.0,23114,4,3,3,3,2,4,3,2,1,3,2,3,2,3,0,train
+562.23134,S,0,MLST.ecoli_achtman_4.167,PRJEB4681,United Kingdom,2003.0,23134,0,3,0,2,3,0,4,4,4,2,2,3,2,3,0,train
+562.23138,S,0,MLST.ecoli_achtman_4.1486,PRJEB4681,United Kingdom,2002.0,23138,1,2,0,1,0,0,3,1,4,0,2,3,2,3,0,train
+562.23148,R,1,MLST.ecoli_achtman_4.79,PRJEB4681,United Kingdom,2003.0,23148,3,4,2,2,1,4,4,4,4,3,2,3,2,3,0,train
+562.23166,S,0,MLST.ecoli_achtman_4.1431,PRJEB4681,United Kingdom,2004.0,23166,2,4,2,1,2,0,4,3,4,0,2,3,2,3,0,train
+562.23170,S,0,MLST.ecoli_achtman_4.393,PRJEB4681,United Kingdom,2004.0,23170,0,0,2,0,3,2,2,3,1,3,2,3,2,3,0,train
+562.23171,S,0,MLST.ecoli_achtman_4.393,PRJEB4681,United Kingdom,2004.0,23171,3,4,4,2,3,2,2,3,1,3,2,3,2,3,0,train
+562.23176,S,0,MLST.ecoli_achtman_4.62,PRJEB4681,United Kingdom,2004.0,23176,2,4,0,2,4,4,4,4,4,3,2,3,2,3,0,train
+562.23185,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2004.0,23185,0,0,1,2,2,1,2,4,0,2,2,3,2,3,0,train
+562.23202,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2004.0,23202,3,1,2,1,0,1,2,4,0,2,2,3,2,3,0,train
+562.23203,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2004.0,23203,1,0,3,3,0,1,2,4,0,2,2,3,2,3,0,train
+562.23218,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2005.0,23218,3,1,4,0,4,2,1,1,2,4,2,3,2,3,0,train
+562.23229,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23229,4,3,0,1,2,4,1,3,4,0,2,3,2,3,0,train
+562.23231,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23231,4,2,4,4,2,4,1,3,4,0,2,3,2,3,0,train
+562.23235,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23235,3,4,2,1,4,4,1,3,4,0,2,3,2,3,0,train
+562.23241,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2005.0,23241,1,4,1,0,3,2,1,1,2,4,2,3,2,3,0,train
+562.23249,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2005.0,23249,2,0,0,0,0,2,1,1,2,4,2,3,2,3,0,train
+562.23251,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2005.0,23251,0,2,0,0,3,1,2,4,0,2,2,3,2,3,0,train
+562.23255,R,1,MLST.ecoli_achtman_4.648,PRJEB4681,United Kingdom,2005.0,23255,3,3,4,4,0,1,1,4,2,2,2,3,2,3,0,train
+562.23259,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23259,2,0,3,4,2,4,1,3,4,0,2,3,2,3,0,train
+562.23269,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23269,1,1,0,2,3,4,1,3,4,0,2,3,2,3,0,train
+562.23274,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2005.0,23274,2,1,2,1,1,1,2,4,0,2,2,3,2,3,0,train
+562.23277,S,0,MLST.ecoli_achtman_4.14,PRJEB4681,United Kingdom,2005.0,23277,2,3,0,0,4,0,2,1,4,3,2,3,2,3,0,train
+562.23312,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2006.0,23312,1,3,3,4,1,2,1,1,2,4,2,3,2,3,0,train
+562.23327,S,0,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2006.0,23327,2,2,1,3,4,2,4,4,3,2,2,3,2,3,0,train
+562.23328,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2007.0,23328,2,2,3,4,0,4,1,3,4,0,2,3,2,3,0,train
+562.23345,S,0,MLST.ecoli_achtman_4.101,PRJEB4681,United Kingdom,2007.0,23345,0,4,1,3,4,4,0,2,0,3,2,3,2,3,0,train
+562.23373,S,0,MLST.ecoli_achtman_4.393,PRJEB4681,United Kingdom,2007.0,23373,2,3,2,4,0,2,2,3,1,3,2,3,2,3,0,train
+562.23383,R,1,MLST.ecoli_achtman_4.23,PRJEB4681,United Kingdom,2007.0,23383,3,2,3,1,3,4,0,4,0,2,2,3,2,3,0,train
+562.23384,R,1,MLST.ecoli_achtman_4.648,PRJEB4681,United Kingdom,2007.0,23384,4,0,4,4,3,1,1,4,2,2,2,3,2,3,0,train
+562.23385,R,1,MLST.ecoli_achtman_4.443,PRJEB4681,United Kingdom,2008.0,23385,1,1,3,1,1,4,0,3,4,3,2,3,2,3,0,train
+562.23388,S,0,MLST.ecoli_achtman_4.1262,PRJEB4681,United Kingdom,2009.0,23388,3,2,0,3,2,2,3,3,2,0,2,3,2,3,0,train
+562.23399,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2009.0,23399,0,1,0,3,2,4,1,3,4,0,2,3,2,3,0,train
+562.23414,S,0,MLST.ecoli_achtman_4.421,PRJEB4681,United Kingdom,2008.0,23414,1,4,2,0,2,1,0,3,4,0,2,3,2,3,0,train
+562.23441,R,1,MLST.ecoli_achtman_4.394,PRJEB4681,United Kingdom,2006.0,23441,4,4,3,4,3,2,2,3,0,1,2,3,2,3,0,train
+562.23444,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2007.0,23444,3,3,4,3,2,1,2,4,0,2,2,3,2,3,0,train
+562.23448,R,1,MLST.ecoli_achtman_4.38,PRJEB4681,United Kingdom,2006.0,23448,0,1,4,1,3,1,2,4,4,3,2,3,2,3,0,train
+562.23459,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2007.0,23459,4,0,3,4,2,2,1,1,2,4,2,3,2,3,0,train
+562.23466,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2006.0,23466,0,2,1,1,2,1,2,4,0,2,2,3,2,3,0,train
+562.23479,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2006.0,23479,3,2,1,3,4,1,2,4,0,2,2,3,2,3,0,train
+562.23490,S,0,MLST.ecoli_achtman_4.348,PRJEB4681,United Kingdom,2007.0,23490,2,1,3,4,3,4,2,4,0,1,2,3,2,3,0,train
+562.23513,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2008.0,23513,2,3,0,3,1,2,1,1,2,4,2,3,2,3,0,train
+562.23516,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2008.0,23516,2,1,0,4,1,1,2,4,0,2,2,3,2,3,0,train
+562.23520,S,0,MLST.ecoli_achtman_4.362,PRJEB4681,United Kingdom,2008.0,23520,4,4,3,1,1,4,1,4,4,4,2,3,2,3,0,train
+562.23532,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2006.0,23532,4,4,0,1,3,4,1,3,4,0,2,3,2,3,0,train
+562.23533,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2008.0,23533,3,0,4,4,3,2,1,1,2,4,2,3,2,3,0,train
+562.23554,S,0,MLST.ecoli_achtman_4.23,PRJEB4681,United Kingdom,2006.0,23554,2,3,1,3,2,4,0,4,0,2,2,3,2,3,0,train
+562.23578,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2008.0,23578,2,3,2,1,4,2,1,1,2,4,2,3,2,3,0,train
+562.23583,S,0,MLST.ecoli_achtman_4.409,PRJEB4681,United Kingdom,2009.0,23583,3,4,0,1,3,1,3,4,1,0,2,3,2,3,0,train
+562.23587,R,1,MLST.ecoli_achtman_4.144,PRJEB4681,United Kingdom,2009.0,23587,3,1,2,2,3,4,4,2,1,2,2,3,2,3,0,train
+562.23595,R,1,MLST.ecoli_achtman_4.405,PRJEB4681,United Kingdom,2009.0,23595,1,0,0,2,1,4,4,2,0,0,2,3,2,3,0,train
+562.23599,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2009.0,23599,3,3,0,3,2,2,1,1,2,4,2,3,2,3,0,train
+562.23601,R,1,MLST.ecoli_achtman_4.405,PRJEB4681,United Kingdom,2009.0,23601,0,3,2,1,4,4,4,2,0,0,2,3,2,3,0,train
+562.23618,R,1,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2009.0,23618,3,3,4,4,1,2,4,4,3,2,2,3,2,3,0,train
+562.23647,R,1,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2010.0,23647,4,2,1,0,4,1,2,4,0,2,2,3,2,3,0,train
+562.23651,S,0,MLST.ecoli_achtman_4.14,PRJEB4681,United Kingdom,2010.0,23651,0,0,2,4,2,0,2,1,4,3,2,3,2,3,0,train
+562.23668,S,0,MLST.ecoli_achtman_4.998,PRJEB4681,United Kingdom,2010.0,23668,2,0,4,2,1,1,4,1,0,4,2,3,2,3,0,train
+562.23673,S,0,MLST.ecoli_achtman_4.117,PRJEB4681,United Kingdom,2010.0,23673,3,2,0,4,1,0,2,4,2,4,2,3,2,3,0,train
+562.23676,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2010.0,23676,1,4,0,1,0,1,2,4,0,2,2,3,2,3,0,train
+562.23689,S,0,MLST.ecoli_achtman_4.12,PRJEB4681,United Kingdom,2010.0,23689,2,1,4,1,0,1,2,4,4,2,2,3,2,3,0,train
+562.23690,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2010.0,23690,4,1,3,1,4,1,2,4,0,2,2,3,2,3,0,train
+562.23693,S,0,MLST.ecoli_achtman_4.1618,PRJEB4681,United Kingdom,2010.0,23693,1,2,1,4,3,4,4,3,4,2,2,3,2,3,0,train
+562.23694,S,0,MLST.ecoli_achtman_4.62,PRJEB4681,United Kingdom,2010.0,23694,0,0,3,1,2,4,4,4,4,3,2,3,2,3,0,train
+562.23698,S,0,MLST.ecoli_achtman_4.14,PRJEB4681,United Kingdom,2010.0,23698,2,2,1,3,1,0,2,1,4,3,2,3,2,3,0,train
+562.23699,S,0,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2010.0,23699,0,0,4,3,1,2,4,4,3,2,2,3,2,3,0,train
+562.23703,S,0,MLST.ecoli_achtman_4.74,PRJEB4681,United Kingdom,2010.0,23703,1,2,3,3,3,2,4,2,1,0,2,3,2,3,0,train
+562.23712,R,1,MLST.ecoli_achtman_4.117,PRJEB4681,United Kingdom,2010.0,23712,1,3,0,2,2,0,2,4,2,4,2,3,2,3,0,train
+562.23713,R,1,MLST.ecoli_achtman_4.91,PRJEB4681,United Kingdom,2010.0,23713,0,4,3,3,4,0,2,1,0,2,2,3,2,3,0,train
+562.23720,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2011.0,23720,4,0,2,4,4,2,1,1,2,4,2,3,2,3,0,train
+562.23728,S,0,MLST.ecoli_achtman_4.10,PRJEB4681,United Kingdom,2011.0,23728,3,4,4,3,4,4,0,4,4,0,2,3,2,3,0,train
+562.23733,S,0,MLST.ecoli_achtman_4.567,PRJEB4681,United Kingdom,2011.0,23733,1,2,4,1,3,4,3,2,1,3,2,3,2,3,0,train
+562.23748,S,0,MLST.ecoli_achtman_4.421,PRJEB4681,United Kingdom,2011.0,23748,3,3,0,2,0,1,0,3,4,0,2,3,2,3,0,train
+562.23755,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2011.0,23755,3,1,3,2,3,1,2,4,0,2,2,3,2,3,0,train
+562.23756,S,0,MLST.ecoli_achtman_4.10,PRJEB4681,United Kingdom,2011.0,23756,0,3,2,0,3,4,0,4,4,0,2,3,2,3,0,train
+562.23769,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2011.0,23769,0,3,0,2,2,4,1,3,4,0,2,3,2,3,0,train
+562.23790,S,0,MLST.ecoli_achtman_4.88,PRJEB4681,United Kingdom,2012.0,23790,4,3,3,0,2,2,0,2,4,0,3,2,3,1,1,test
+562.23793,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23793,1,2,1,1,2,4,1,3,4,0,2,3,2,3,0,train
+562.23798,S,0,MLST.ecoli_achtman_4.88,PRJEB4681,United Kingdom,2004.0,23798,4,2,0,2,1,2,0,2,4,0,2,3,2,3,0,train
+562.23811,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2007.0,23811,0,0,4,0,2,2,1,1,2,4,2,3,2,3,0,train
+562.23812,S,0,MLST.ecoli_achtman_4.5242,PRJEB4681,United Kingdom,2007.0,23812,0,2,1,0,2,4,4,2,2,1,2,3,2,3,0,train
+562.23813,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2007.0,23813,0,4,0,3,3,1,2,4,0,2,2,3,2,3,0,train
+562.23816,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2006.0,23816,1,1,2,2,2,2,1,1,2,4,2,3,2,3,0,train
+562.23829,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2009.0,23829,1,1,2,4,0,1,2,4,0,2,2,3,2,3,0,train
+562.23830,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2009.0,23830,0,0,1,2,1,4,1,3,4,0,2,3,2,3,0,train
+562.23831,S,0,MLST.ecoli_achtman_4.69,PRJEB4681,United Kingdom,2009.0,23831,3,3,4,4,0,2,4,4,3,2,2,3,2,3,0,train
+562.23833,S,0,MLST.ecoli_achtman_4.38,PRJEB4681,United Kingdom,2011.0,23833,1,1,1,2,1,1,2,4,4,3,2,3,2,3,0,train
+562.23837,S,0,MLST.ecoli_achtman_4.393,PRJEB4681,United Kingdom,2009.0,23837,1,0,0,2,1,2,2,3,1,3,2,3,2,3,0,train
+562.23846,S,0,MLST.ecoli_achtman_4.95,PRJEB4681,United Kingdom,2011.0,23846,4,3,4,3,0,1,2,4,0,2,2,3,2,3,0,train
+562.23847,S,0,MLST.ecoli_achtman_4.59,PRJEB4681,United Kingdom,2011.0,23847,3,3,4,0,3,1,2,2,2,3,2,3,2,3,0,train
+562.23848,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2011.0,23848,0,3,4,4,3,4,1,3,4,0,2,3,2,3,0,train
+562.23863,S,0,MLST.ecoli_achtman_4.127,PRJEB4681,United Kingdom,2008.0,23863,3,3,0,4,4,1,2,0,0,3,2,3,2,3,0,train
+562.23873,S,0,MLST.ecoli_achtman_4.640,PRJEB4681,United Kingdom,2005.0,23873,3,4,4,3,3,0,4,3,1,3,2,3,2,3,0,train
+562.23874,R,1,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2005.0,23874,4,1,2,4,0,4,1,3,4,0,2,3,2,3,0,train
+562.23875,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2005.0,23875,2,1,4,3,4,2,1,1,2,4,2,3,2,3,0,train
+562.23881,S,0,MLST.ecoli_achtman_4.131,PRJEB4681,United Kingdom,2008.0,23881,0,3,1,2,4,4,1,3,4,0,2,3,2,3,0,train
+562.23887,S,0,MLST.ecoli_achtman_4.141,PRJEB4681,United Kingdom,2011.0,23887,2,3,0,3,4,4,2,2,2,3,2,3,2,3,0,train
+562.23910,R,1,MLST.ecoli_achtman_4.38,PRJEB4681,United Kingdom,2011.0,23910,2,0,2,3,0,1,2,4,4,3,2,3,2,3,0,train
+562.23918,R,1,MLST.ecoli_achtman_4.12,PRJEB4681,United Kingdom,2009.0,23918,0,2,4,1,2,1,2,4,4,2,2,3,2,3,0,train
+562.23925,R,1,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2008.0,23925,1,1,0,3,1,2,1,1,2,4,2,3,2,3,0,train
+562.23936,S,0,MLST.ecoli_achtman_4.73,PRJEB4681,United Kingdom,2002.0,23936,3,2,2,3,2,2,1,1,2,4,2,3,2,3,0,train
+562.28131,R,1,MLST.ecoli_achtman_4.156,PRJNA360014,Hong Kong,2014.0,28131,1,0,3,2,2,1,1,2,0,3,1,0,1,0,3,test
+562.28389,S,0,MLST.ecoli_achtman_4.1276,PRJNA292904,cn_tekil_562.28389,,28389,1,0,4,0,4,0,4,2,4,3,3,2,3,1,1,na
+562.42638,S,0,MLST.ecoli_achtman_4.131,PRJNA278886,USA,2015.0,42638,2,2,4,3,1,4,1,3,4,0,3,2,3,1,1,test
+562.42647,R,1,MLST.ecoli_achtman_4.410,PRJNA278886,USA,2015.0,42647,2,4,4,3,4,0,1,4,3,1,3,2,3,1,1,test
+562.42656,R,1,MLST.ecoli_achtman_4.2772,PRJNA278886,USA,2015.0,42656,2,4,4,2,3,1,4,4,4,2,3,2,3,1,1,test
+562.42674,R,1,MLST.ecoli_achtman_4.2772,PRJNA278886,USA,2016.0,42674,1,3,0,3,0,1,4,4,4,2,3,2,3,1,1,test
+562.42679,R,1,MLST.ecoli_achtman_4.405,PRJNA278886,USA,2015.0,42679,0,1,3,4,4,4,4,2,0,0,3,2,3,1,1,test
+562.42700,S,0,MLST.ecoli_achtman_4.648,PRJNA278886,USA,2016.0,42700,0,4,1,2,3,1,1,4,2,2,3,2,3,1,1,test
+562.42732,S,0,MLST.ecoli_achtman_4.7094,PRJNA278886,USA,2017.0,42732,3,2,3,1,3,4,4,1,2,2,3,2,3,1,1,test
+562.42776,S,0,MLST.ecoli_achtman_4.131,PRJNA278886,USA,2015.0,42776,3,1,0,1,3,4,1,3,4,0,3,2,3,1,1,test
+562.42777,S,0,MLST.ecoli_achtman_4.131,PRJNA278886,USA,2015.0,42777,0,0,3,0,4,4,1,3,4,0,3,2,3,1,1,test
+562.42787,R,1,MLST.ecoli_achtman_4.131,PRJNA278886,USA,2014.0,42787,2,0,4,0,4,4,1,3,4,0,3,2,3,1,1,test
+562.42790,S,0,MLST.ecoli_achtman_4.131,PRJNA278886,USA,2014.0,42790,4,4,3,2,3,4,1,3,4,0,3,2,3,1,1,test
+562.42827,R,1,MLST.ecoli_achtman_4.131,PRJNA288601,USA,2014.0,42827,1,2,4,2,2,4,1,3,4,0,3,2,3,1,1,test
+562.42837,S,0,MLST.ecoli_achtman_4.131,PRJNA288601,USA,2014.0,42837,1,4,1,0,4,4,1,3,4,0,3,2,3,1,1,test
+562.42858,S,0,MLST.ecoli_achtman_4.131,PRJNA288601,USA,2013.0,42858,0,0,1,4,2,4,1,3,4,0,3,2,3,1,1,test
+562.42862,S,0,MLST.ecoli_achtman_4.131,PRJNA288601,USA,2013.0,42862,4,4,1,2,0,4,1,3,4,0,3,2,3,1,1,test
+562.42863,R,1,MLST.ecoli_achtman_4.131,PRJNA288601,USA,2014.0,42863,3,0,2,4,4,4,1,3,4,0,3,2,3,1,1,test
+562.42864,R,1,MLST.ecoli_achtman_4.38,PRJNA288601,USA,2014.0,42864,2,4,4,2,1,1,2,4,4,3,3,2,3,1,1,test
+562.42871,R,1,MLST.ecoli_achtman_4.1386,PRJNA288601,USA,2012.0,42871,3,1,4,1,4,0,1,3,0,1,3,2,3,1,1,test
+562.48345,R,1,st_tekil_562.48345,pr_tekil_562.48345,Canada,2016.0,48345,4,4,1,2,1,0,1,3,1,2,0,1,0,2,2,test
+562.57367,S,0,MLST.ecoli_achtman_4.2003,pr_tekil_562.57367,Thailand,2015.0,57367,3,3,3,1,2,4,2,4,0,3,3,2,3,1,1,test
+562.57397,S,0,MLST.ecoli_achtman_4.877,pr_tekil_562.57397,Thailand,2015.0,57397,3,4,0,2,3,4,4,3,4,2,3,2,3,1,1,test
+562.57413,S,0,MLST.ecoli_achtman_4.1001,pr_tekil_562.57413,Thailand,2015.0,57413,2,2,1,4,3,2,1,4,4,3,3,2,3,1,1,test
+562.57418,S,0,MLST.ecoli_achtman_4.5951,pr_tekil_562.57418,Thailand,2015.0,57418,4,1,1,1,2,3,4,3,2,2,3,2,3,1,1,test
+562.57427,S,0,10,pr_tekil_562.57427,Thailand,2015.0,57427,3,1,0,4,3,4,3,4,0,3,3,2,3,1,1,test
+562.57428,S,0,MLST.ecoli_achtman_4.10,pr_tekil_562.57428,Thailand,2015.0,57428,4,1,4,4,4,4,0,4,4,0,3,2,3,1,1,test
+562.57429,S,0,MLST.ecoli_achtman_4.205,pr_tekil_562.57429,Thailand,2015.0,57429,4,4,3,0,1,2,0,2,4,2,3,2,3,1,1,test
+562.57436,R,1,MLST.ecoli_achtman_4.1196,pr_tekil_562.57436,Thailand,2015.0,57436,1,1,2,4,1,4,1,4,2,3,3,2,3,1,1,test
+562.57450,R,1,MLST.ecoli_achtman_4.46,pr_tekil_562.57450,Thailand,2015.0,57450,4,4,1,1,1,2,0,2,0,3,3,2,3,1,1,test
+562.57461,R,1,MLST.ecoli_achtman_4.1585,pr_tekil_562.57461,Thailand,2015.0,57461,0,3,2,4,1,0,4,2,0,2,3,2,3,1,1,test
+562.57466,S,0,MLST.ecoli_achtman_4.421,pr_tekil_562.57466,Thailand,2015.0,57466,0,0,0,0,4,1,0,3,4,0,3,2,3,1,1,test
+562.57471,S,0,MLST.ecoli_achtman_4.34,pr_tekil_562.57471,Thailand,2015.0,57471,4,3,2,2,0,2,4,1,4,3,3,2,3,1,1,test
+562.57476,S,0,MLST.ecoli_achtman_4.457,pr_tekil_562.57476,Thailand,2015.0,57476,4,1,3,3,4,2,2,3,2,0,3,2,3,1,1,test
+562.57479,R,1,MLST.ecoli_achtman_4.2003,pr_tekil_562.57479,Thailand,2015.0,57479,3,0,2,1,1,4,2,4,0,3,3,2,3,1,1,test
+562.57495,R,1,MLST.ecoli_achtman_4.410,pr_tekil_562.57495,Thailand,2015.0,57495,0,3,4,1,4,0,1,4,3,1,3,2,3,1,1,test
+562.58781,S,0,MLST.ecoli_achtman_4.10,pr_tekil_562.58781,Singapore,2011.0,58781,4,2,2,4,2,4,0,4,4,0,3,2,3,1,1,train
+562.58792,S,0,MLST.ecoli_achtman_4.8097,pr_tekil_562.58792,Singapore,2013.0,58792,4,2,3,3,0,1,1,2,2,1,3,2,3,1,1,test
+562.96449,S,0,MLST.ecoli_achtman_4.3202,pr_tekil_562.96449,England,,96449,0,1,3,0,3,1,0,3,4,1,3,2,3,1,1,na
+562.96458,R,1,MLST.ecoli_achtman_4.212,pr_tekil_562.96458,England,,96458,1,2,3,2,4,2,4,3,2,0,3,2,3,1,1,na
+562.96479,S,0,MLST.ecoli_achtman_4.73,pr_tekil_562.96479,England,,96479,3,0,2,2,1,2,1,1,2,4,3,2,3,1,1,na
+562.96482,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96482,England,,96482,2,0,4,1,4,4,1,3,4,0,3,2,3,1,1,na
+562.96483,S,0,MLST.ecoli_achtman_4.10,pr_tekil_562.96483,England,,96483,1,1,3,1,1,4,0,4,4,0,3,2,3,1,1,na
+562.96487,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96487,England,,96487,2,4,1,4,1,4,1,3,4,0,3,2,3,1,1,na
+562.96488,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96488,England,,96488,3,0,2,0,2,4,1,3,4,0,3,2,3,1,1,na
+562.96492,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96492,England,,96492,4,4,1,4,2,4,1,3,4,0,3,2,3,1,1,na
+562.96500,S,0,MLST.ecoli_achtman_4.3202,pr_tekil_562.96500,England,,96500,4,0,2,0,3,1,0,3,4,1,3,2,3,1,1,na
+562.96505,S,0,MLST.ecoli_achtman_4.3202,pr_tekil_562.96505,England,,96505,0,1,3,3,4,1,0,3,4,1,3,2,3,1,1,na
+562.96520,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96520,England,,96520,4,4,0,2,0,4,1,3,4,0,3,2,3,1,1,na
+562.96526,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.96526,England,,96526,1,0,2,1,0,2,4,4,3,2,3,2,3,1,1,na
+562.96530,S,0,MLST.ecoli_achtman_4.10,pr_tekil_562.96530,England,,96530,4,0,2,3,2,4,0,4,4,0,3,2,3,1,1,na
+562.96536,S,0,MLST.ecoli_achtman_4.10,pr_tekil_562.96536,England,,96536,1,1,2,1,4,4,0,4,4,0,3,2,3,1,1,na
+562.96537,S,0,MLST.ecoli_achtman_4.10,pr_tekil_562.96537,England,,96537,4,1,1,0,2,4,0,4,4,0,3,2,3,1,1,na
+562.96542,S,0,MLST.ecoli_achtman_4.93,pr_tekil_562.96542,England,,96542,0,3,2,4,2,3,1,2,3,1,3,2,3,1,1,na
+562.96555,R,1,MLST.ecoli_achtman_4.90,pr_tekil_562.96555,England,,96555,1,0,4,1,4,4,2,4,4,3,3,2,3,1,1,na
+562.96558,R,1,MLST.ecoli_achtman_4.90,pr_tekil_562.96558,England,,96558,4,0,2,1,1,4,2,4,4,3,3,2,3,1,1,na
+562.96563,R,1,MLST.ecoli_achtman_4.641,pr_tekil_562.96563,England,,96563,3,2,1,0,0,2,3,4,4,0,3,2,3,1,1,na
+562.96564,R,1,MLST.ecoli_achtman_4.641,pr_tekil_562.96564,England,,96564,2,0,2,2,1,2,3,4,4,0,3,2,3,1,1,na
+562.96622,S,0,MLST.ecoli_achtman_4.155,pr_tekil_562.96622,England,,96622,1,2,2,2,0,2,4,2,3,1,3,2,3,1,1,na
+562.96624,S,0,MLST.ecoli_achtman_4.226,pr_tekil_562.96624,England,,96624,3,0,0,1,4,2,1,3,4,3,3,2,3,1,1,na
+562.96631,S,0,MLST.ecoli_achtman_4.6151,pr_tekil_562.96631,England,,96631,3,1,4,4,0,2,0,1,2,2,3,2,3,1,1,na
+562.96633,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96633,England,,96633,4,4,2,0,4,4,1,3,4,0,3,2,3,1,1,na
+562.96653,S,0,MLST.ecoli_achtman_4.155,pr_tekil_562.96653,England,,96653,3,4,1,1,1,2,4,2,3,1,3,2,3,1,1,na
+562.96676,S,0,MLST.ecoli_achtman_4.155,pr_tekil_562.96676,England,,96676,1,3,3,0,1,2,4,2,3,1,3,2,3,1,1,na
+562.96678,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96678,England,,96678,2,2,2,0,1,4,1,3,4,0,3,2,3,1,1,na
+562.96705,R,1,MLST.ecoli_achtman_4.1193,pr_tekil_562.96705,England,,96705,4,2,3,0,1,3,2,4,3,3,3,2,3,1,1,na
+562.96726,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.96726,England,,96726,2,2,2,1,2,4,1,3,4,0,3,2,3,1,1,na
+562.96727,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.96727,England,,96727,2,0,4,3,2,4,1,3,4,0,3,2,3,1,1,na
+562.96742,S,0,MLST.ecoli_achtman_4.7095,pr_tekil_562.96742,England,,96742,2,1,4,2,2,0,0,3,4,0,3,2,3,1,1,na
+562.96762,S,0,MLST.ecoli_achtman_4.428,pr_tekil_562.96762,England,,96762,3,0,0,2,4,0,4,1,4,2,3,2,3,1,1,na
+562.96768,S,0,MLST.ecoli_achtman_4.428,pr_tekil_562.96768,England,,96768,4,3,2,2,3,0,4,1,4,2,3,2,3,1,1,na
+562.96770,S,0,MLST.ecoli_achtman_4.428,pr_tekil_562.96770,England,,96770,0,0,2,2,3,0,4,1,4,2,3,2,3,1,1,na
+562.96771,S,0,MLST.ecoli_achtman_4.156,pr_tekil_562.96771,England,,96771,2,2,2,3,0,1,1,2,0,3,3,2,3,1,1,na
+562.96774,S,0,MLST.ecoli_achtman_4.394,pr_tekil_562.96774,England,,96774,2,3,3,0,4,2,2,3,0,1,3,2,3,1,1,na
+562.96783,R,1,MLST.ecoli_achtman_4.443,pr_tekil_562.96783,England,,96783,2,0,2,2,3,4,0,3,4,3,3,2,3,1,1,na
+562.96789,R,1,MLST.ecoli_achtman_4.443,pr_tekil_562.96789,England,,96789,0,0,1,4,4,4,0,3,4,3,3,2,3,1,1,na
+562.96791,R,1,MLST.ecoli_achtman_4.443,pr_tekil_562.96791,England,,96791,4,3,1,1,2,4,0,3,4,3,3,2,3,1,1,na
+562.96801,R,1,MLST.ecoli_achtman_4.73,pr_tekil_562.96801,England,,96801,2,3,3,0,4,2,1,1,2,4,3,2,3,1,1,na
+562.96809,R,1,MLST.ecoli_achtman_4.73,pr_tekil_562.96809,England,,96809,2,3,1,2,0,2,1,1,2,4,3,2,3,1,1,na
+562.96812,R,1,MLST.ecoli_achtman_4.73,pr_tekil_562.96812,England,,96812,0,3,4,2,4,2,1,1,2,4,3,2,3,1,1,na
+562.96824,S,0,MLST.ecoli_achtman_4.7093,pr_tekil_562.96824,England,,96824,3,1,4,1,3,4,0,2,1,1,3,2,3,1,1,na
+562.96830,R,1,MLST.ecoli_achtman_4.38,pr_tekil_562.96830,England,,96830,1,4,1,0,0,1,2,4,4,3,3,2,3,1,1,na
+562.96840,S,0,MLST.ecoli_achtman_4.136,pr_tekil_562.96840,England,,96840,3,0,2,3,1,1,2,4,0,0,3,2,3,1,1,na
+562.96870,S,0,MLST.ecoli_achtman_4.38,pr_tekil_562.96870,England,,96870,0,0,0,3,3,1,2,4,4,3,3,2,3,1,1,na
+562.96878,S,0,MLST.ecoli_achtman_4.3877,pr_tekil_562.96878,England,,96878,4,2,4,3,1,0,3,1,0,0,3,2,3,1,1,na
+562.96889,S,0,MLST.ecoli_achtman_4.3877,pr_tekil_562.96889,England,,96889,1,3,1,3,2,0,3,1,0,0,3,2,3,1,1,na
+562.96893,S,0,MLST.ecoli_achtman_4.88,pr_tekil_562.96893,England,,96893,2,1,1,4,0,2,0,2,4,0,3,2,3,1,1,na
+562.96923,S,0,MLST.ecoli_achtman_4.1434,pr_tekil_562.96923,England,,96923,2,1,3,1,2,2,0,4,3,1,3,2,3,1,1,na
+562.96941,S,0,MLST.ecoli_achtman_4.3877,pr_tekil_562.96941,England,,96941,4,4,3,4,4,0,3,1,0,0,3,2,3,1,1,na
+562.96949,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.96949,England,,96949,3,3,0,2,0,4,1,3,4,0,3,2,3,1,1,na
+562.96953,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.96953,England,,96953,4,2,3,0,1,4,1,3,4,0,3,2,3,1,1,na
+562.96959,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.96959,England,,96959,2,2,4,0,2,4,1,3,4,0,3,2,3,1,1,na
+562.96978,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.96978,England,,96978,1,4,2,3,3,4,1,3,4,0,3,2,3,1,1,na
+562.96984,S,0,MLST.ecoli_achtman_4.354,pr_tekil_562.96984,England,,96984,3,0,0,1,0,1,1,1,2,2,3,2,3,1,1,na
+562.96995,R,1,MLST.ecoli_achtman_4.648,pr_tekil_562.96995,England,,96995,4,0,1,3,1,1,1,4,2,2,3,2,3,1,1,na
+562.96999,R,1,MLST.ecoli_achtman_4.648,pr_tekil_562.96999,England,,96999,1,1,1,0,1,1,1,4,2,2,3,2,3,1,1,na
+562.97029,S,0,MLST.ecoli_achtman_4.58,pr_tekil_562.97029,England,,97029,0,2,0,3,0,0,0,3,4,0,3,2,3,1,1,na
+562.97035,S,0,MLST.ecoli_achtman_4.2598,pr_tekil_562.97035,England,,97035,1,3,1,4,1,4,2,3,0,3,3,2,3,1,1,na
+562.97042,S,0,MLST.ecoli_achtman_4.117,pr_tekil_562.97042,England,,97042,4,3,0,0,0,0,2,4,2,4,3,2,3,1,1,na
+562.97048,S,0,MLST.ecoli_achtman_4.2967,pr_tekil_562.97048,England,,97048,1,4,4,4,2,4,2,2,1,3,3,2,3,1,1,na
+562.97054,S,0,MLST.ecoli_achtman_4.1431,pr_tekil_562.97054,England,,97054,1,2,4,3,1,0,4,3,4,0,3,2,3,1,1,na
+562.97067,S,0,MLST.ecoli_achtman_4.1196,pr_tekil_562.97067,England,,97067,3,0,0,0,4,4,1,4,2,3,3,2,3,1,1,na
+562.97088,R,1,MLST.ecoli_achtman_4.404,pr_tekil_562.97088,England,,97088,3,1,0,0,4,2,4,3,4,2,3,2,3,1,1,na
+562.97089,R,1,MLST.ecoli_achtman_4.404,pr_tekil_562.97089,England,,97089,2,3,3,1,1,2,4,3,4,2,3,2,3,1,1,na
+562.97094,S,0,MLST.ecoli_achtman_4.354,pr_tekil_562.97094,England,,97094,3,2,0,0,1,1,1,1,2,2,3,2,3,1,1,na
+562.97108,S,0,MLST.ecoli_achtman_4.7097,pr_tekil_562.97108,England,,97108,3,4,0,4,2,1,4,4,1,4,3,2,3,1,1,na
+562.97121,S,0,MLST.ecoli_achtman_4.635,pr_tekil_562.97121,England,,97121,4,2,0,4,0,2,4,2,1,0,3,2,3,1,1,na
+562.97123,R,1,MLST.ecoli_achtman_4.354,pr_tekil_562.97123,England,,97123,2,0,1,3,4,1,1,1,2,2,3,2,3,1,1,na
+562.97125,S,0,MLST.ecoli_achtman_4.635,pr_tekil_562.97125,England,,97125,1,0,0,1,0,2,4,2,1,0,3,2,3,1,1,na
+562.97127,S,0,MLST.ecoli_achtman_4.635,pr_tekil_562.97127,England,,97127,4,4,4,1,3,2,4,2,1,0,3,2,3,1,1,na
+562.97128,S,0,MLST.ecoli_achtman_4.144,pr_tekil_562.97128,England,,97128,1,4,0,1,4,4,4,2,1,2,3,2,3,1,1,na
+562.97129,S,0,MLST.ecoli_achtman_4.144,pr_tekil_562.97129,England,,97129,0,2,3,2,4,4,4,2,1,2,3,2,3,1,1,na
+562.97138,S,0,MLST.ecoli_achtman_4.117,pr_tekil_562.97138,England,,97138,2,1,1,3,3,0,2,4,2,4,3,2,3,1,1,na
+562.97152,S,0,MLST.ecoli_achtman_4.58,pr_tekil_562.97152,England,,97152,0,1,3,1,2,0,0,3,4,0,3,2,3,1,1,na
+562.97174,S,0,MLST.ecoli_achtman_4.443,pr_tekil_562.97174,England,,97174,2,3,2,4,4,4,0,3,4,3,3,2,3,1,1,na
+562.97183,S,0,MLST.ecoli_achtman_4.7098,pr_tekil_562.97183,England,,97183,1,4,2,4,0,0,2,3,4,3,3,2,3,1,1,na
+562.97187,R,1,MLST.ecoli_achtman_4.95,pr_tekil_562.97187,England,,97187,0,3,2,1,2,1,2,4,0,2,3,2,3,1,1,na
+562.97189,R,1,MLST.ecoli_achtman_4.95,pr_tekil_562.97189,England,,97189,4,0,1,0,4,1,2,4,0,2,3,2,3,1,1,na
+562.97191,R,1,MLST.ecoli_achtman_4.95,pr_tekil_562.97191,England,,97191,3,3,3,3,2,1,2,4,0,2,3,2,3,1,1,na
+562.97193,S,0,MLST.ecoli_achtman_4.14,pr_tekil_562.97193,England,,97193,0,4,4,4,0,0,2,1,4,3,3,2,3,1,1,na
+562.97194,S,0,MLST.ecoli_achtman_4.14,pr_tekil_562.97194,England,,97194,4,1,4,4,4,0,2,1,4,3,3,2,3,1,1,na
+562.97197,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.97197,England,,97197,2,3,2,0,2,2,4,4,3,2,3,2,3,1,1,na
+562.97198,S,0,MLST.ecoli_achtman_4.196,pr_tekil_562.97198,England,,97198,0,4,1,1,0,0,0,4,1,1,3,2,3,1,1,na
+562.97203,S,0,MLST.ecoli_achtman_4.2178,pr_tekil_562.97203,England,,97203,0,2,2,3,3,1,4,2,1,1,3,2,3,1,1,na
+562.97210,S,0,MLST.ecoli_achtman_4.1193,pr_tekil_562.97210,England,,97210,1,2,1,4,0,3,2,4,3,3,3,2,3,1,1,na
+562.97214,S,0,MLST.ecoli_achtman_4.7095,pr_tekil_562.97214,England,,97214,3,0,1,2,4,0,0,3,4,0,3,2,3,1,1,na
+562.97217,S,0,MLST.ecoli_achtman_4.1193,pr_tekil_562.97217,England,,97217,3,4,3,2,0,3,2,4,3,3,3,2,3,1,1,na
+562.97225,S,0,MLST.ecoli_achtman_4.443,pr_tekil_562.97225,England,,97225,2,2,4,3,3,4,0,3,4,3,3,2,3,1,1,na
+562.97242,S,0,MLST.ecoli_achtman_4.1723,pr_tekil_562.97242,England,,97242,0,0,0,3,4,2,2,1,4,3,3,2,3,1,1,na
+562.97249,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.97249,England,,97249,2,0,4,1,3,4,1,3,4,0,3,2,3,1,1,na
+562.97259,S,0,MLST.ecoli_achtman_4.443,pr_tekil_562.97259,England,,97259,3,3,2,1,4,4,0,3,4,3,3,2,3,1,1,na
+562.97260,S,0,MLST.ecoli_achtman_4.443,pr_tekil_562.97260,England,,97260,0,2,2,2,0,4,0,3,4,3,3,2,3,1,1,na
+562.97264,S,0,MLST.ecoli_achtman_4.409,pr_tekil_562.97264,England,,97264,0,2,1,3,0,1,3,4,1,0,3,2,3,1,1,na
+562.97285,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.97285,England,,97285,3,1,3,4,4,4,1,3,4,0,3,2,3,1,1,na
+562.97289,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.97289,England,,97289,1,0,1,4,3,4,1,3,4,0,3,2,3,1,1,na
+562.97296,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.97296,England,,97296,4,0,1,0,4,4,1,3,4,0,3,2,3,1,1,na
+562.97314,S,0,MLST.ecoli_achtman_4.569,pr_tekil_562.97314,England,,97314,2,0,1,0,0,4,4,2,2,0,3,2,3,1,1,na
+562.97317,R,1,MLST.ecoli_achtman_4.59,pr_tekil_562.97317,England,,97317,0,4,0,1,2,1,2,2,2,3,3,2,3,1,1,na
+562.97325,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.97325,England,,97325,3,1,2,3,0,2,4,4,3,2,3,2,3,1,1,na
+562.97327,S,0,MLST.ecoli_achtman_4.59,pr_tekil_562.97327,England,,97327,0,3,0,3,3,1,2,2,2,3,3,2,3,1,1,na
+562.97335,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.97335,England,,97335,1,4,1,2,3,2,4,4,3,2,3,2,3,1,1,na
+562.97336,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.97336,England,,97336,1,1,1,0,2,2,4,4,3,2,3,2,3,1,1,na
+562.97351,R,1,MLST.ecoli_achtman_4.59,pr_tekil_562.97351,England,,97351,3,4,3,4,0,1,2,2,2,3,3,2,3,1,1,na
+562.97355,R,1,MLST.ecoli_achtman_4.59,pr_tekil_562.97355,England,,97355,0,2,2,4,1,1,2,2,2,3,3,2,3,1,1,na
+562.97358,S,0,MLST.ecoli_achtman_4.59,pr_tekil_562.97358,England,,97358,0,3,1,1,4,1,2,2,2,3,3,2,3,1,1,na
+562.97379,S,0,MLST.ecoli_achtman_4.58,pr_tekil_562.97379,England,,97379,0,3,4,1,3,0,0,3,4,0,3,2,3,1,1,na
+562.97380,S,0,MLST.ecoli_achtman_4.58,pr_tekil_562.97380,England,,97380,2,4,3,0,1,0,0,3,4,0,3,2,3,1,1,na
+562.97385,S,0,MLST.ecoli_achtman_4.7095,pr_tekil_562.97385,England,,97385,0,1,3,2,2,0,0,3,4,0,3,2,3,1,1,na
+562.97392,S,0,MLST.ecoli_achtman_4.1193,pr_tekil_562.97392,England,,97392,1,4,4,0,0,3,2,4,3,3,3,2,3,1,1,na
+562.97400,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.97400,England,,97400,0,1,0,0,2,4,1,3,4,0,3,2,3,1,1,na
+562.97408,S,0,MLST.ecoli_achtman_4.4087,pr_tekil_562.97408,England,,97408,0,3,4,1,3,1,1,4,1,0,3,2,3,1,1,na
+562.97409,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.97409,England,,97409,3,0,1,2,1,4,1,3,4,0,3,2,3,1,1,na
+562.97421,R,1,MLST.ecoli_achtman_4.7095,pr_tekil_562.97421,England,,97421,3,4,1,0,3,0,0,3,4,0,3,2,3,1,1,na
+562.97434,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.97434,England,,97434,1,1,3,4,1,2,4,4,3,2,3,2,3,1,1,na
+562.97439,R,1,MLST.ecoli_achtman_4.7095,pr_tekil_562.97439,England,,97439,2,2,0,0,3,0,0,3,4,0,3,2,3,1,1,na
+562.97440,S,0,MLST.ecoli_achtman_4.7095,pr_tekil_562.97440,England,,97440,0,2,2,1,0,0,0,3,4,0,3,2,3,1,1,na
+562.97452,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.97452,England,,97452,0,4,0,4,4,4,1,3,4,0,3,2,3,1,1,na
+562.97469,S,0,MLST.ecoli_achtman_4.3006,pr_tekil_562.97469,England,,97469,3,4,2,4,2,3,1,1,0,0,3,2,3,1,1,na
+562.97470,S,0,MLST.ecoli_achtman_4.3006,pr_tekil_562.97470,England,,97470,1,2,0,2,4,3,1,1,0,0,3,2,3,1,1,na
+562.97482,R,1,MLST.ecoli_achtman_4.131,pr_tekil_562.97482,England,,97482,4,2,2,4,4,4,1,3,4,0,3,2,3,1,1,na
+562.97500,S,0,MLST.ecoli_achtman_4.131,pr_tekil_562.97500,England,,97500,4,1,1,1,4,4,1,3,4,0,3,2,3,1,1,na
+562.97501,S,0,MLST.ecoli_achtman_4.69,pr_tekil_562.97501,England,,97501,2,2,2,3,0,2,4,4,3,2,3,2,3,1,1,na
+562.97502,R,1,MLST.ecoli_achtman_4.1193,pr_tekil_562.97502,England,,97502,1,1,0,3,4,3,2,4,3,3,3,2,3,1,1,na

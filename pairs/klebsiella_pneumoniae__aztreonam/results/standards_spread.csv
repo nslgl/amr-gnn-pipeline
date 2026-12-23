@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+klebsiella_pneumoniae__aztreonam,standart_ham,kural,0.103,3,0.028,0.0
+klebsiella_pneumoniae__aztreonam,standart_ham,genom_büyüklüğü,0.039,3,0.043,0.564
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,0.125,3,0.027,0.0
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,0.087,3,0.041,0.018
+klebsiella_pneumoniae__aztreonam,yöntem,kural,0.029,2,0.025,0.322
+klebsiella_pneumoniae__aztreonam,yöntem,genom_büyüklüğü,0.053,2,0.034,0.14
+klebsiella_pneumoniae__aztreonam,standart,kural,0.03,2,0.021,0.248
+klebsiella_pneumoniae__aztreonam,standart,genom_büyüklüğü,0.027,2,0.031,0.526
+klebsiella_pneumoniae__aztreonam,ülke,kural,,1,,
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,0.061,6,0.043,0.112
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,0.108,6,0.063,0.022

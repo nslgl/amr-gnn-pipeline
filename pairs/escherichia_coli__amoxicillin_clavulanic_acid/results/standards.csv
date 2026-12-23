@@ -1,0 +1,95 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,kural,bilinmiyor,181,52,52,0.287,0.605,0.526,0.688,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,kural,EUCAST,174,65,65,0.374,0.574,0.5,0.649,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,kural,CLSI,28,16,12,0.571,0.719,0.583,0.845,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,kural,eucast,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,genom_büyüklüğü,bilinmiyor,181,52,52,0.287,0.729,0.651,0.804,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,genom_büyüklüğü,EUCAST,174,65,65,0.374,0.586,0.473,0.678,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,genom_büyüklüğü,CLSI,28,16,12,0.571,0.656,0.433,0.851,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_ham,genom_büyüklüğü,eucast,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,kural,bilinmiyor,341,104,104,0.305,0.598,0.54,0.656,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,kural,2016,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,kural,2021,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,kural,2015,10,6,4,0.6,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,genom_büyüklüğü,bilinmiyor,341,104,104,0.305,0.702,0.639,0.759,
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,genom_büyüklüğü,2016,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,genom_büyüklüğü,2021,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart_yılı,genom_büyüklüğü,2015,10,6,4,0.6,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,kural,broth_dilution,244,97,97,0.398,0.549,0.489,0.607,
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,kural,agar_dilution,128,34,34,0.266,0.667,0.581,0.76,
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,kural,disk_diffusion,12,1,1,0.083,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,kural,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,genom_büyüklüğü,broth_dilution,244,97,97,0.398,0.628,0.554,0.702,
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,genom_büyüklüğü,agar_dilution,128,34,34,0.266,0.747,0.641,0.832,
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,genom_büyüklüğü,disk_diffusion,12,1,1,0.083,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,yöntem,genom_büyüklüğü,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,standart,kural,bilinmiyor,181,52,52,0.287,0.605,0.526,0.688,
+escherichia_coli__amoxicillin_clavulanic_acid,standart,kural,EUCAST,176,65,65,0.369,0.577,0.493,0.657,
+escherichia_coli__amoxicillin_clavulanic_acid,standart,kural,CLSI,28,16,12,0.571,0.719,0.583,0.845,
+escherichia_coli__amoxicillin_clavulanic_acid,standart,genom_büyüklüğü,bilinmiyor,181,52,52,0.287,0.729,0.651,0.804,
+escherichia_coli__amoxicillin_clavulanic_acid,standart,genom_büyüklüğü,EUCAST,176,65,65,0.369,0.592,0.521,0.682,
+escherichia_coli__amoxicillin_clavulanic_acid,standart,genom_büyüklüğü,CLSI,28,16,12,0.571,0.656,0.433,0.851,
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,United Kingdom,180,51,51,0.283,0.601,0.518,0.677,
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,England,125,37,37,0.296,0.568,0.482,0.66,
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,Ireland,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,USA,18,9,9,0.5,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,Thailand,15,5,5,0.333,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,Portugal,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,Canada,9,7,2,0.778,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,Singapore,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,Hong Kong,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,kural,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,United Kingdom,180,51,51,0.283,0.723,0.637,0.802,
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,England,125,37,37,0.296,0.725,0.633,0.809,
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,Ireland,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,USA,18,9,9,0.5,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,Thailand,15,5,5,0.333,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,Portugal,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,Canada,9,7,2,0.778,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,Singapore,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,Hong Kong,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,ülke,genom_büyüklüğü,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,bilinmiyor,149,60,60,0.403,0.558,0.478,0.633,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2010.0,24,6,6,0.25,0.727,0.479,0.905,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2015.0,21,8,8,0.381,0.668,0.46,0.833,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2009.0,21,9,9,0.429,0.782,0.609,0.933,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2011.0,20,3,3,0.15,,,,azınlık<5
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2007.0,19,11,8,0.579,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2012.0,19,5,5,0.263,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2005.0,16,5,5,0.312,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2006.0,15,10,5,0.667,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2004.0,14,1,1,0.071,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2008.0,13,4,4,0.308,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2003.0,12,2,2,0.167,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2002.0,10,2,2,0.2,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2014.0,7,5,2,0.714,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2020.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2001.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2019.0,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2016.0,3,2,1,0.667,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2013.0,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2021.0,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,1999.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,kural,2017.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,bilinmiyor,149,60,60,0.403,0.627,0.537,0.714,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2010.0,24,6,6,0.25,0.62,0.381,0.872,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2015.0,21,8,8,0.381,0.404,0.145,0.663,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2009.0,21,9,9,0.429,0.833,0.608,1.0,
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2011.0,20,3,3,0.15,,,,azınlık<5
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2007.0,19,11,8,0.579,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2012.0,19,5,5,0.263,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2005.0,16,5,5,0.312,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2006.0,15,10,5,0.667,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2004.0,14,1,1,0.071,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2008.0,13,4,4,0.308,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2003.0,12,2,2,0.167,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2002.0,10,2,2,0.2,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2014.0,7,5,2,0.714,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2020.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2001.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2019.0,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2016.0,3,2,1,0.667,,,,n<20
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2013.0,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2021.0,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,1999.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__amoxicillin_clavulanic_acid,toplama_yılı,genom_büyüklüğü,2017.0,1,0,0,0.0,,,,tek sınıflı

@@ -1,0 +1,75 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,kural,CLSI,189,170,19,0.899,0.665,0.518,0.794,
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,kural,bilinmiyor,17,5,5,0.294,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,kural,EUCAST,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,genom_büyüklüğü,CLSI,189,170,19,0.899,0.594,0.456,0.738,
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,genom_büyüklüğü,bilinmiyor,17,5,5,0.294,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,genom_büyüklüğü,EUCAST,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,2017,126,115,11,0.913,0.782,0.603,0.963,
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,2024,41,39,2,0.951,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,bilinmiyor,32,17,15,0.531,0.531,0.316,0.781,
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,2020,10,8,2,0.8,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,2016,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,2017,126,115,11,0.913,0.495,0.316,0.684,
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,2024,41,39,2,0.951,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,bilinmiyor,32,17,15,0.531,0.706,0.514,0.877,
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,2020,10,8,2,0.8,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,2016,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,yöntem,kural,broth_dilution,208,178,30,0.856,0.607,0.478,0.734,
+klebsiella_pneumoniae__nitrofurantoin,yöntem,kural,disk_diffusion,5,4,1,0.8,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,yöntem,kural,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,yöntem,genom_büyüklüğü,broth_dilution,208,178,30,0.856,0.568,0.456,0.682,
+klebsiella_pneumoniae__nitrofurantoin,yöntem,genom_büyüklüğü,disk_diffusion,5,4,1,0.8,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,yöntem,genom_büyüklüğü,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,standart,kural,CLSI,189,170,19,0.899,0.665,0.518,0.794,
+klebsiella_pneumoniae__nitrofurantoin,standart,kural,bilinmiyor,17,5,5,0.294,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart,kural,EUCAST,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,standart,genom_büyüklüğü,CLSI,189,170,19,0.899,0.594,0.456,0.738,
+klebsiella_pneumoniae__nitrofurantoin,standart,genom_büyüklüğü,bilinmiyor,17,5,5,0.294,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,standart,genom_büyüklüğü,EUCAST,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,USA,125,114,11,0.912,0.783,0.578,0.969,
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Saudi Arabia,41,39,2,0.951,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Nigeria,10,8,2,0.8,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Italy,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Barbados,7,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Australia,6,3,3,0.5,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Pakistan,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Saint Kitts,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Dominica,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Belize,2,1,1,0.5,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Trinidad,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,China,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,USA,125,114,11,0.912,0.499,0.293,0.709,
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Saudi Arabia,41,39,2,0.951,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Nigeria,10,8,2,0.8,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Italy,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Barbados,7,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Australia,6,3,3,0.5,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Pakistan,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Saint Kitts,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Dominica,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Belize,2,1,1,0.5,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Trinidad,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,China,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,bilinmiyor,97,73,24,0.753,0.588,0.414,0.728,
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2014.0,43,41,2,0.953,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2013.0,34,31,3,0.912,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2012.0,23,22,1,0.957,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2015.0,10,10,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2016.0,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2011.0,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,2023.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,bilinmiyor,97,73,24,0.753,0.707,0.586,0.841,
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2014.0,43,41,2,0.953,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2013.0,34,31,3,0.912,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2012.0,23,22,1,0.957,,,,azınlık<5
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2015.0,10,10,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2016.0,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2011.0,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,2023.0,1,1,0,1.0,,,,tek sınıflı

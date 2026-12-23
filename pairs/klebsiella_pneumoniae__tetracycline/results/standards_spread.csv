@@ -1,0 +1,11 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+klebsiella_pneumoniae__tetracycline,standart_ham,kural,0.019,2,0.015,0.33
+klebsiella_pneumoniae__tetracycline,standart_ham,genom_büyüklüğü,0.021,2,0.025,0.494
+klebsiella_pneumoniae__tetracycline,standart_yılı,kural,0.047,3,0.025,0.05
+klebsiella_pneumoniae__tetracycline,standart_yılı,genom_büyüklüğü,0.055,3,0.04,0.22
+klebsiella_pneumoniae__tetracycline,yöntem,kural,,1,,
+klebsiella_pneumoniae__tetracycline,yöntem,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__tetracycline,ülke,kural,,1,,
+klebsiella_pneumoniae__tetracycline,ülke,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__tetracycline,toplama_yılı,kural,0.03,5,0.039,0.716
+klebsiella_pneumoniae__tetracycline,toplama_yılı,genom_büyüklüğü,0.041,5,0.062,0.812

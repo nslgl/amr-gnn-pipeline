@@ -1,0 +1,93 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+escherichia_coli__cefoxitin,standart_ham,kural,CLSI,69,16,16,0.232,0.448,0.282,0.605,
+escherichia_coli__cefoxitin,standart_ham,kural,EUCAST,55,30,25,0.545,0.872,0.782,0.944,
+escherichia_coli__cefoxitin,standart_ham,kural,bilinmiyor,49,1,1,0.02,,,,azınlık<5
+escherichia_coli__cefoxitin,standart_ham,kural,clsi,9,1,1,0.111,,,,n<20
+escherichia_coli__cefoxitin,standart_ham,genom_büyüklüğü,CLSI,69,16,16,0.232,0.494,0.332,0.664,
+escherichia_coli__cefoxitin,standart_ham,genom_büyüklüğü,EUCAST,55,30,25,0.545,0.555,0.403,0.716,
+escherichia_coli__cefoxitin,standart_ham,genom_büyüklüğü,bilinmiyor,49,1,1,0.02,,,,azınlık<5
+escherichia_coli__cefoxitin,standart_ham,genom_büyüklüğü,clsi,9,1,1,0.111,,,,n<20
+escherichia_coli__cefoxitin,standart_yılı,kural,bilinmiyor,85,30,30,0.353,0.782,0.671,0.88,
+escherichia_coli__cefoxitin,standart_yılı,kural,2009,46,2,2,0.043,,,,azınlık<5
+escherichia_coli__cefoxitin,standart_yılı,kural,2016,23,9,9,0.391,0.706,0.459,0.972,
+escherichia_coli__cefoxitin,standart_yılı,kural,2021,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,standart_yılı,kural,2015,8,6,2,0.75,,,,n<20
+escherichia_coli__cefoxitin,standart_yılı,kural,2020,6,1,1,0.167,,,,n<20
+escherichia_coli__cefoxitin,standart_yılı,kural,2013,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,bilinmiyor,85,30,30,0.353,0.687,0.541,0.83,
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,2009,46,2,2,0.043,,,,azınlık<5
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,2016,23,9,9,0.391,0.381,0.168,0.661,
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,2021,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,2015,8,6,2,0.75,,,,n<20
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,2020,6,1,1,0.167,,,,n<20
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,2013,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,yöntem,kural,broth_dilution,148,26,26,0.176,0.634,0.508,0.758,
+escherichia_coli__cefoxitin,yöntem,kural,disk_diffusion,32,21,11,0.656,1.0,1.0,1.0,
+escherichia_coli__cefoxitin,yöntem,kural,mic_unspecified,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,yöntem,kural,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,yöntem,genom_büyüklüğü,broth_dilution,148,26,26,0.176,0.481,0.35,0.608,
+escherichia_coli__cefoxitin,yöntem,genom_büyüklüğü,disk_diffusion,32,21,11,0.656,0.55,0.335,0.821,
+escherichia_coli__cefoxitin,yöntem,genom_büyüklüğü,mic_unspecified,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,yöntem,genom_büyüklüğü,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,standart,kural,CLSI,78,17,17,0.218,0.495,0.34,0.643,
+escherichia_coli__cefoxitin,standart,kural,EUCAST,55,30,25,0.545,0.872,0.782,0.944,
+escherichia_coli__cefoxitin,standart,kural,bilinmiyor,49,1,1,0.02,,,,azınlık<5
+escherichia_coli__cefoxitin,standart,genom_büyüklüğü,CLSI,78,17,17,0.218,0.516,0.338,0.664,
+escherichia_coli__cefoxitin,standart,genom_büyüklüğü,EUCAST,55,30,25,0.545,0.555,0.403,0.716,
+escherichia_coli__cefoxitin,standart,genom_büyüklüğü,bilinmiyor,49,1,1,0.02,,,,azınlık<5
+escherichia_coli__cefoxitin,ülke,kural,United Kingdom,47,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,kural,China,46,2,2,0.043,,,,azınlık<5
+escherichia_coli__cefoxitin,ülke,kural,Ireland,23,9,9,0.391,0.706,0.459,0.972,
+escherichia_coli__cefoxitin,ülke,kural,Germany,21,21,0,1.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,kural,USA,20,9,9,0.45,0.515,0.249,0.818,
+escherichia_coli__cefoxitin,ülke,kural,Portugal,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,kural,Canada,9,7,2,0.778,,,,n<20
+escherichia_coli__cefoxitin,ülke,kural,Singapore,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,kural,Zimbabwe,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,kural,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,United Kingdom,47,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,China,46,2,2,0.043,,,,azınlık<5
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,Ireland,23,9,9,0.391,0.381,0.168,0.661,
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,Germany,21,21,0,1.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,USA,20,9,9,0.45,0.455,0.174,0.754,
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,Portugal,11,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,Canada,9,7,2,0.778,,,,n<20
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,Singapore,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,Zimbabwe,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,bilinmiyor,70,11,11,0.157,0.595,0.34,0.8,
+escherichia_coli__cefoxitin,toplama_yılı,kural,2012.0,28,11,11,0.393,0.791,0.652,0.931,
+escherichia_coli__cefoxitin,toplama_yılı,kural,2014.0,11,7,4,0.636,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,kural,2011.0,10,2,2,0.2,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,kural,2010.0,9,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2009.0,8,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2016.0,7,4,3,0.571,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,kural,2006.0,6,6,0,1.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2020.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2007.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2015.0,5,3,2,0.6,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,kural,2008.0,4,2,2,0.5,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,kural,2013.0,4,2,2,0.5,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,kural,2019.0,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2021.0,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,1999.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2022.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,kural,2017.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,bilinmiyor,70,11,11,0.157,0.336,0.186,0.502,
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2012.0,28,11,11,0.393,0.834,0.609,0.998,
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2014.0,11,7,4,0.636,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2011.0,10,2,2,0.2,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2010.0,9,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2009.0,8,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2016.0,7,4,3,0.571,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2006.0,6,6,0,1.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2020.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2007.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2015.0,5,3,2,0.6,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2008.0,4,2,2,0.5,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2013.0,4,2,2,0.5,,,,n<20
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2019.0,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2021.0,2,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,1999.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2022.0,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,2017.0,1,0,0,0.0,,,,tek sınıflı

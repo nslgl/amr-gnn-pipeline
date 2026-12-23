@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+escherichia_coli__piperacillin_tazobactam,standart_ham,kural,0.011,2,0.029,0.776
+escherichia_coli__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,0.166,2,0.039,0.0
+escherichia_coli__piperacillin_tazobactam,standart_yılı,kural,,1,,
+escherichia_coli__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,,1,,
+escherichia_coli__piperacillin_tazobactam,yöntem,kural,0.028,2,0.043,0.722
+escherichia_coli__piperacillin_tazobactam,yöntem,genom_büyüklüğü,0.136,2,0.056,0.008
+escherichia_coli__piperacillin_tazobactam,standart,kural,0.016,3,0.03,0.682
+escherichia_coli__piperacillin_tazobactam,standart,genom_büyüklüğü,0.162,3,0.04,0.0
+escherichia_coli__piperacillin_tazobactam,ülke,kural,0.021,3,0.046,0.836
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,0.082,3,0.06,0.226
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,0.17,2,0.071,0.002
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,0.071,2,0.092,0.668

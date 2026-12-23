@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+mycobacterium_tuberculosis__ethambutol,standart_ham,kural,0.007,2,0.028,0.952
+mycobacterium_tuberculosis__ethambutol,standart_ham,genom_büyüklüğü,0.109,2,0.037,0.002
+mycobacterium_tuberculosis__ethambutol,standart_yılı,kural,0.005,2,0.019,0.8704
+mycobacterium_tuberculosis__ethambutol,standart_yılı,genom_büyüklüğü,0.109,2,0.023,0.0
+mycobacterium_tuberculosis__ethambutol,yöntem,kural,0.077,3,0.03,0.004
+mycobacterium_tuberculosis__ethambutol,yöntem,genom_büyüklüğü,0.16,3,0.038,0.0
+mycobacterium_tuberculosis__ethambutol,standart,kural,0.007,2,0.028,0.952
+mycobacterium_tuberculosis__ethambutol,standart,genom_büyüklüğü,0.109,2,0.037,0.002
+mycobacterium_tuberculosis__ethambutol,ülke,kural,0.1,3,0.047,0.004
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,0.084,3,0.062,0.192
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,,1,,
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,,1,,

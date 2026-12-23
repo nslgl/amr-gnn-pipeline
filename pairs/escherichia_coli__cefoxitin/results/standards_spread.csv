@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+escherichia_coli__cefoxitin,standart_ham,kural,0.211,2,0.054,0.0
+escherichia_coli__cefoxitin,standart_ham,genom_büyüklüğü,0.03,2,0.07,0.88
+escherichia_coli__cefoxitin,standart_yılı,kural,0.031,2,0.053,0.7515
+escherichia_coli__cefoxitin,standart_yılı,genom_büyüklüğü,0.125,2,0.065,0.0822
+escherichia_coli__cefoxitin,yöntem,kural,0.14,2,0.031,0.0
+escherichia_coli__cefoxitin,yöntem,genom_büyüklüğü,0.026,2,0.043,0.6219
+escherichia_coli__cefoxitin,standart,kural,0.186,2,0.053,0.0
+escherichia_coli__cefoxitin,standart,genom_büyüklüğü,0.019,2,0.068,0.94
+escherichia_coli__cefoxitin,ülke,kural,0.095,2,0.077,0.272
+escherichia_coli__cefoxitin,ülke,genom_büyüklüğü,0.037,2,0.097,0.946
+escherichia_coli__cefoxitin,toplama_yılı,kural,0.089,2,0.048,0.118
+escherichia_coli__cefoxitin,toplama_yılı,genom_büyüklüğü,0.225,2,0.057,0.0

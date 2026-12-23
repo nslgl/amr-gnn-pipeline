@@ -1,0 +1,107 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__aztreonam,standart_ham,kural,CLSI,370,314,56,0.849,0.681,0.615,0.749,
+klebsiella_pneumoniae__aztreonam,standart_ham,kural,clsi,89,53,36,0.596,0.945,0.902,0.981,
+klebsiella_pneumoniae__aztreonam,standart_ham,kural,bilinmiyor,59,37,22,0.627,0.834,0.758,0.915,
+klebsiella_pneumoniae__aztreonam,standart_ham,kural,EUCAST,20,19,1,0.95,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,standart_ham,genom_büyüklüğü,CLSI,370,314,56,0.849,0.652,0.566,0.726,
+klebsiella_pneumoniae__aztreonam,standart_ham,genom_büyüklüğü,clsi,89,53,36,0.596,0.729,0.623,0.836,
+klebsiella_pneumoniae__aztreonam,standart_ham,genom_büyüklüğü,bilinmiyor,59,37,22,0.627,0.752,0.609,0.885,
+klebsiella_pneumoniae__aztreonam,standart_ham,genom_büyüklüğü,EUCAST,20,19,1,0.95,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2017,266,228,38,0.857,0.621,0.537,0.698,
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,bilinmiyor,107,82,25,0.766,0.752,0.668,0.816,
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2020,90,54,36,0.6,0.946,0.905,0.983,
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2018,18,2,2,0.111,,,,n<20
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2016,16,16,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2013,14,14,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2014,13,13,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2015,13,13,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,kural,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2017,266,228,38,0.857,0.564,0.471,0.669,
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,bilinmiyor,107,82,25,0.766,0.754,0.638,0.86,
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2020,90,54,36,0.6,0.72,0.623,0.829,
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2018,18,2,2,0.111,,,,n<20
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2016,16,16,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2013,14,14,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2014,13,13,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2015,13,13,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,standart_yılı,genom_büyüklüğü,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,yöntem,kural,broth_dilution,422,328,94,0.777,0.729,0.685,0.774,
+klebsiella_pneumoniae__aztreonam,yöntem,kural,disk_diffusion,69,66,3,0.957,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,yöntem,kural,mic_unspecified,47,29,18,0.617,0.827,0.731,0.909,
+klebsiella_pneumoniae__aztreonam,yöntem,genom_büyüklüğü,broth_dilution,422,328,94,0.777,0.631,0.57,0.702,
+klebsiella_pneumoniae__aztreonam,yöntem,genom_büyüklüğü,disk_diffusion,69,66,3,0.957,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,yöntem,genom_büyüklüğü,mic_unspecified,47,29,18,0.617,0.808,0.689,0.923,
+klebsiella_pneumoniae__aztreonam,standart,kural,CLSI,459,367,92,0.8,0.741,0.699,0.783,
+klebsiella_pneumoniae__aztreonam,standart,kural,bilinmiyor,59,37,22,0.627,0.834,0.758,0.915,
+klebsiella_pneumoniae__aztreonam,standart,kural,EUCAST,20,19,1,0.95,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,standart,genom_büyüklüğü,CLSI,459,367,92,0.8,0.668,0.603,0.725,
+klebsiella_pneumoniae__aztreonam,standart,genom_büyüklüğü,bilinmiyor,59,37,22,0.627,0.752,0.609,0.885,
+klebsiella_pneumoniae__aztreonam,standart,genom_büyüklüğü,EUCAST,20,19,1,0.95,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,ülke,kural,USA,378,289,89,0.765,0.731,0.684,0.77,
+klebsiella_pneumoniae__aztreonam,ülke,kural,Colombia,60,57,3,0.95,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,ülke,kural,Vietnam,29,27,2,0.931,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,ülke,kural,Thailand,12,11,1,0.917,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,kural,bilinmiyor,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Barbados,7,2,2,0.286,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,kural,Saint Kitts,6,1,1,0.167,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,kural,Pakistan,5,5,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Dominica,4,1,1,0.25,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,kural,Nepal,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Trinidad,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Italy,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Greece,3,3,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Belize,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,India,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Saint Lucia,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Brazil,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Sweden,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,kural,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,USA,378,289,89,0.765,0.627,0.559,0.704,
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Colombia,60,57,3,0.95,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Vietnam,29,27,2,0.931,,,,azınlık<5
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Thailand,12,11,1,0.917,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,bilinmiyor,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Barbados,7,2,2,0.286,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Saint Kitts,6,1,1,0.167,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Pakistan,5,5,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Dominica,4,1,1,0.25,,,,n<20
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Nepal,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Trinidad,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Italy,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Greece,3,3,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Belize,2,2,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,India,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Saint Lucia,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Brazil,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Sweden,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,ülke,genom_büyüklüğü,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2014.0,150,128,22,0.853,0.698,0.609,0.784,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,bilinmiyor,106,57,49,0.538,0.819,0.75,0.877,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2013.0,100,89,11,0.89,0.729,0.548,0.852,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2015.0,79,65,14,0.823,0.746,0.601,0.869,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2012.0,55,47,8,0.855,0.693,0.495,0.854,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2016.0,27,19,8,0.704,0.921,0.833,1.0,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2017.0,13,10,3,0.769,,,,n<20
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2011.0,6,6,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2021.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,toplama_yılı,kural,2023.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2014.0,150,128,22,0.853,0.544,0.39,0.688,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,bilinmiyor,106,57,49,0.538,0.822,0.745,0.893,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2013.0,100,89,11,0.89,0.614,0.438,0.783,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2015.0,79,65,14,0.823,0.724,0.55,0.886,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2012.0,55,47,8,0.855,0.593,0.34,0.816,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2016.0,27,19,8,0.704,0.796,0.554,1.0,
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2017.0,13,10,3,0.769,,,,n<20
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2011.0,6,6,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2021.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__aztreonam,toplama_yılı,genom_büyüklüğü,2023.0,1,1,0,1.0,,,,tek sınıflı

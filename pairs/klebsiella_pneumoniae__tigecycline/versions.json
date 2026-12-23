@@ -1,0 +1,40 @@
+{
+  "pair": "klebsiella_pneumoniae__tigecycline",
+  "species": "klebsiella_pneumoniae",
+  "n_genomes": 304,
+  "built_at": "2026-12-04T13:23:12Z",
+  "tools": {
+    "amrfinder": "4.2.7",
+    "amrfinder_db": "Software directory: '/kaggle/working/env/bin/' Software version: 4.2.7 Database directory: '/kaggle/working/env/share/amrfinderplus/data/2026-10-29.1' Database version: 2026-10-29.1 Running: amrfinder",
+    "tbprofiler": "tb-profiler version 6.7.0",
+    "panaroo": "panaroo 1.8.1"
+  },
+  "resistome_levels": {
+    "gene": 214,
+    "class": 39,
+    "class_other": 11
+  },
+  "resistome": {
+    "tool": "amrfinder",
+    "n_features": 328,
+    "organism": "Klebsiella_pneumoniae",
+    "n_hits": 10900,
+    "type_counts": {
+      "STRESS": 5375,
+      "AMR": 4939,
+      "VIRULENCE": 586
+    }
+  },
+  "n_complete": 304,
+  "pgfam": {
+    "kaynak": "BV-BRC genome_feature.pgfam_id",
+    "n_genom": 304,
+    "n_aile_toplam": 15194,
+    "n_aile_degisken": 12559
+  },
+  "kmer": {
+    "k": 10,
+    "n_canonical": 524800,
+    "n_variable": 524758
+  }
+}

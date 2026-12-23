@@ -1,0 +1,91 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+mycobacterium_tuberculosis__ethambutol,standart_ham,kural,bilinmiyor,338,94,94,0.278,0.832,0.783,0.879,
+mycobacterium_tuberculosis__ethambutol,standart_ham,kural,CLSI,42,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,standart_ham,kural,WHO: Guidelines for Surveillance of Drug Resistance in Tuberculosis,31,7,7,0.226,0.857,0.707,0.982,
+mycobacterium_tuberculosis__ethambutol,standart_ham,genom_büyüklüğü,bilinmiyor,338,94,94,0.278,0.345,0.283,0.4,
+mycobacterium_tuberculosis__ethambutol,standart_ham,genom_büyüklüğü,CLSI,42,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,standart_ham,genom_büyüklüğü,WHO: Guidelines for Surveillance of Drug Resistance in Tuberculosis,31,7,7,0.226,0.738,0.511,0.92,
+mycobacterium_tuberculosis__ethambutol,standart_yılı,kural,bilinmiyor,380,94,94,0.247,0.839,0.795,0.879,
+mycobacterium_tuberculosis__ethambutol,standart_yılı,kural,2009,31,7,7,0.226,0.857,0.707,0.982,
+mycobacterium_tuberculosis__ethambutol,standart_yılı,genom_büyüklüğü,bilinmiyor,380,94,94,0.247,0.327,0.273,0.385,
+mycobacterium_tuberculosis__ethambutol,standart_yılı,genom_büyüklüğü,2009,31,7,7,0.226,0.738,0.511,0.92,
+mycobacterium_tuberculosis__ethambutol,yöntem,kural,broth_dilution,189,32,32,0.169,0.845,0.77,0.904,
+mycobacterium_tuberculosis__ethambutol,yöntem,kural,bilinmiyor,133,16,16,0.12,0.947,0.865,0.991,
+mycobacterium_tuberculosis__ethambutol,yöntem,kural,mic_unspecified,73,46,27,0.63,0.728,0.626,0.828,
+mycobacterium_tuberculosis__ethambutol,yöntem,kural,agar_dilution,13,5,5,0.385,,,,n<20
+mycobacterium_tuberculosis__ethambutol,yöntem,kural,critical_concentration,3,2,1,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,yöntem,genom_büyüklüğü,broth_dilution,189,32,32,0.169,0.245,0.176,0.32,
+mycobacterium_tuberculosis__ethambutol,yöntem,genom_büyüklüğü,bilinmiyor,133,16,16,0.12,0.603,0.441,0.774,
+mycobacterium_tuberculosis__ethambutol,yöntem,genom_büyüklüğü,mic_unspecified,73,46,27,0.63,0.432,0.294,0.557,
+mycobacterium_tuberculosis__ethambutol,yöntem,genom_büyüklüğü,agar_dilution,13,5,5,0.385,,,,n<20
+mycobacterium_tuberculosis__ethambutol,yöntem,genom_büyüklüğü,critical_concentration,3,2,1,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,standart,kural,bilinmiyor,338,94,94,0.278,0.832,0.783,0.879,
+mycobacterium_tuberculosis__ethambutol,standart,kural,CLSI,42,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,standart,kural,WHO: GUIDELINES FOR SURVEILLANCE OF DRUG RESISTANCE IN TUBERCULOSIS,31,7,7,0.226,0.857,0.707,0.982,
+mycobacterium_tuberculosis__ethambutol,standart,genom_büyüklüğü,bilinmiyor,338,94,94,0.278,0.345,0.283,0.4,
+mycobacterium_tuberculosis__ethambutol,standart,genom_büyüklüğü,CLSI,42,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,standart,genom_büyüklüğü,WHO: GUIDELINES FOR SURVEILLANCE OF DRUG RESISTANCE IN TUBERCULOSIS,31,7,7,0.226,0.738,0.511,0.92,
+mycobacterium_tuberculosis__ethambutol,ülke,kural,bilinmiyor,124,12,12,0.097,0.936,0.833,0.993,
+mycobacterium_tuberculosis__ethambutol,ülke,kural,India,72,46,26,0.639,0.724,0.619,0.827,
+mycobacterium_tuberculosis__ethambutol,ülke,kural,United Kingdom,59,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Russia,55,18,18,0.327,0.753,0.631,0.867,
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Canada,44,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,kural,South Africa,13,4,4,0.308,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,China,13,5,5,0.385,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Germany,6,4,2,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Vietnam,4,1,1,0.25,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Uzbekistan,4,4,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Myanmar,3,2,1,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Philippines,3,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Moldova,3,1,1,0.333,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Viet Nam,3,2,1,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Peru,2,1,1,0.5,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Denmark,1,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Georgia,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,kural,Tanzania,1,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,bilinmiyor,124,12,12,0.097,0.564,0.362,0.753,
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,India,72,46,26,0.639,0.43,0.29,0.581,
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,United Kingdom,59,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Russia,55,18,18,0.327,0.365,0.219,0.536,
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Canada,44,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,South Africa,13,4,4,0.308,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,China,13,5,5,0.385,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Germany,6,4,2,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Vietnam,4,1,1,0.25,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Uzbekistan,4,4,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Myanmar,3,2,1,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Philippines,3,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Moldova,3,1,1,0.333,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Viet Nam,3,2,1,0.667,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Peru,2,1,1,0.5,,,,n<20
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Denmark,1,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Georgia,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,ülke,genom_büyüklüğü,Tanzania,1,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,bilinmiyor,316,79,79,0.25,0.826,0.776,0.881,
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2008.0,17,4,4,0.235,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2007.0,17,5,5,0.294,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2009.0,15,4,4,0.267,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2010.0,8,2,2,0.25,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2006.0,7,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2013.0,7,2,2,0.286,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2005.0,6,2,2,0.333,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2012.0,6,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2011.0,6,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2014.0,3,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,1996.0,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2001.0,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,kural,2003.0,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,bilinmiyor,316,79,79,0.25,0.367,0.301,0.425,
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2008.0,17,4,4,0.235,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2007.0,17,5,5,0.294,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2009.0,15,4,4,0.267,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2010.0,8,2,2,0.25,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2006.0,7,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2013.0,7,2,2,0.286,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2005.0,6,2,2,0.333,,,,n<20
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2012.0,6,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2011.0,6,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2014.0,3,0,0,0.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,1996.0,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2001.0,1,1,0,1.0,,,,tek sınıflı
+mycobacterium_tuberculosis__ethambutol,toplama_yılı,genom_büyüklüğü,2003.0,1,1,0,1.0,,,,tek sınıflı

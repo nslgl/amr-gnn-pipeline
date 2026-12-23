@@ -1,0 +1,40 @@
+{
+  "pair": "escherichia_coli__cefoxitin",
+  "species": "escherichia_coli",
+  "n_genomes": 182,
+  "built_at": "2026-12-04T13:19:03Z",
+  "tools": {
+    "amrfinder": "4.2.7",
+    "amrfinder_db": "Software directory: '/kaggle/working/env/bin/' Software version: 4.2.7 Database directory: '/kaggle/working/env/share/amrfinderplus/data/2026-10-29.1' Database version: 2026-10-29.1 Running: amrfinder",
+    "tbprofiler": "tb-profiler version 6.7.0",
+    "panaroo": "panaroo 1.8.1"
+  },
+  "pgfam": {
+    "kaynak": "BV-BRC genome_feature.pgfam_id",
+    "n_genom": 182,
+    "n_aile_toplam": 16107,
+    "n_aile_degisken": 13325
+  },
+  "n_complete": 182,
+  "kmer": {
+    "k": 10,
+    "n_canonical": 524800,
+    "n_variable": 524690
+  },
+  "resistome_levels": {
+    "gene": 248,
+    "class": 45,
+    "class_other": 23
+  },
+  "resistome": {
+    "tool": "amrfinder",
+    "n_features": 332,
+    "organism": "Escherichia",
+    "n_hits": 5916,
+    "type_counts": {
+      "AMR": 2615,
+      "VIRULENCE": 2341,
+      "STRESS": 960
+    }
+  }
+}

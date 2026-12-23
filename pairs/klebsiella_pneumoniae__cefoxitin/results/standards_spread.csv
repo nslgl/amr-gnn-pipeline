@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+klebsiella_pneumoniae__cefoxitin,standart_ham,kural,0.112,3,0.036,0.0
+klebsiella_pneumoniae__cefoxitin,standart_ham,genom_büyüklüğü,0.02,3,0.037,0.874
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,0.158,4,0.045,0.0
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,0.087,4,0.047,0.02
+klebsiella_pneumoniae__cefoxitin,yöntem,kural,0.046,2,0.03,0.164
+klebsiella_pneumoniae__cefoxitin,yöntem,genom_büyüklüğü,0.053,2,0.03,0.086
+klebsiella_pneumoniae__cefoxitin,standart,kural,0.022,2,0.029,0.64
+klebsiella_pneumoniae__cefoxitin,standart,genom_büyüklüğü,0.007,2,0.029,0.944
+klebsiella_pneumoniae__cefoxitin,ülke,kural,0.056,2,0.039,0.162
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,0.067,2,0.04,0.048
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,0.149,6,0.05,0.0
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,0.086,6,0.051,0.02

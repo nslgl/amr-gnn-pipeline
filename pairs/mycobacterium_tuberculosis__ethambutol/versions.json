@@ -1,0 +1,88 @@
+{
+  "pair": "mycobacterium_tuberculosis__ethambutol",
+  "species": "mycobacterium_tuberculosis",
+  "n_genomes": 411,
+  "built_at": "2026-12-04T13:23:28Z",
+  "tools": {
+    "amrfinder": "4.2.7",
+    "amrfinder_db": "Software directory: '/kaggle/working/env/bin/' Software version: 4.2.7 Database directory: '/kaggle/working/env/share/amrfinderplus/data/2026-10-29.1' Database version: 2026-10-29.1 Running: amrfinder",
+    "tbprofiler": "tb-profiler version 6.7.0",
+    "panaroo": "panaroo 1.8.1"
+  },
+  "pgfam": {
+    "kaynak": "BV-BRC genome_feature.pgfam_id",
+    "n_genom": 411,
+    "n_aile_toplam": 5372,
+    "n_aile_degisken": 3057
+  },
+  "n_complete": 411,
+  "kmer": {
+    "k": 10,
+    "n_canonical": 524800,
+    "n_variable": 488451
+  },
+  "resistome_levels": {
+    "gene": 81,
+    "class": 21,
+    "class_other": 21
+  },
+  "tbprofiler_native": {
+    "panel_size": 21,
+    "panel": [
+      "amikacin",
+      "bedaquiline",
+      "capreomycin",
+      "clofazimine",
+      "cycloserine",
+      "delamanid",
+      "ethambutol",
+      "ethionamide",
+      "isoniazid",
+      "kanamycin",
+      "levofloxacin",
+      "linezolid",
+      "moxifloxacin",
+      "para-aminosalicylic_acid",
+      "pretomanid",
+      "prothionamide",
+      "pyrazinamide",
+      "rifampicin",
+      "rifapentine",
+      "streptomycin",
+      "terizidone"
+    ],
+    "R_oraný": {
+      "amikacin": 0.054,
+      "bedaquiline": 0.01,
+      "capreomycin": 0.051,
+      "clofazimine": 0.01,
+      "cycloserine": 0.002,
+      "delamanid": 0.005,
+      "ethambutol": 0.28,
+      "ethionamide": 0.2,
+      "isoniazid": 0.389,
+      "kanamycin": 0.109,
+      "levofloxacin": 0.134,
+      "linezolid": 0.005,
+      "moxifloxacin": 0.134,
+      "para-aminosalicylic_acid": 0.029,
+      "pretomanid": 0.005,
+      "prothionamide": 0.187,
+      "pyrazinamide": 0.192,
+      "rifampicin": 0.309,
+      "rifapentine": 0.309,
+      "streptomycin": 0.338,
+      "terizidone": 0.002
+    }
+  },
+  "resistome": {
+    "tool": "tbprofiler",
+    "n_features": 2269,
+    "organism": null,
+    "n_hits": 16351,
+    "type_counts": {
+      "OTHER": 15505,
+      "DR": 846
+    }
+  }
+}

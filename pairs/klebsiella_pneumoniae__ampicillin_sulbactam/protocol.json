@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-12-04T13:27:57Z",
+  "input_hash": "88efabe5cdf3f4409d0ac7dfe636847fc8e40284",
+  "params": {
+    "k": 5,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "test_frac": 0.2,
+    "temporal_cutoff": null,
+    "max_group_frac": 0.4,
+    "temporal_min_test": 50,
+    "temporal_min_coverage": 0.5,
+    "version": 1
+  },
+  "schemes": {
+    "random": null,
+    "st": "grp_st",
+    "method": "grp_method"
+  },
+  "temporal_cutoff": 2013.0,
+  "n_genomes": 355,
+  "sklearn": "1.6.1",
+  "folds_sha1": "4562dd7191a7f9c3e37f0c7c513069b8d0047113"
+}

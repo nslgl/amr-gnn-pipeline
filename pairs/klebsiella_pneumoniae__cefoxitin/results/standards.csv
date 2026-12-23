@@ -1,0 +1,81 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__cefoxitin,standart_ham,kural,CLSI,436,260,176,0.596,0.646,0.594,0.69,
+klebsiella_pneumoniae__cefoxitin,standart_ham,kural,clsi,86,56,30,0.651,0.951,0.906,0.987,
+klebsiella_pneumoniae__cefoxitin,standart_ham,kural,EUCAST,32,14,14,0.438,0.778,0.599,0.919,
+klebsiella_pneumoniae__cefoxitin,standart_ham,kural,bilinmiyor,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,standart_ham,genom_büyüklüğü,CLSI,436,260,176,0.596,0.646,0.59,0.704,
+klebsiella_pneumoniae__cefoxitin,standart_ham,genom_büyüklüğü,clsi,86,56,30,0.651,0.696,0.562,0.81,
+klebsiella_pneumoniae__cefoxitin,standart_ham,genom_büyüklüğü,EUCAST,32,14,14,0.438,0.687,0.493,0.869,
+klebsiella_pneumoniae__cefoxitin,standart_ham,genom_büyüklüğü,bilinmiyor,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2017,244,133,111,0.545,0.511,0.445,0.57,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2020,127,69,58,0.543,0.867,0.792,0.935,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,bilinmiyor,80,53,27,0.662,0.725,0.622,0.819,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2024,46,42,4,0.913,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2016,26,17,9,0.654,0.833,0.659,0.976,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2014,17,15,2,0.882,,,,n<20
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2013,15,13,2,0.867,,,,n<20
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2015,13,12,1,0.923,,,,n<20
+klebsiella_pneumoniae__cefoxitin,standart_yılı,kural,2018,11,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2017,244,133,111,0.545,0.535,0.468,0.614,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2020,127,69,58,0.543,0.679,0.593,0.78,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,bilinmiyor,80,53,27,0.662,0.729,0.592,0.866,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2024,46,42,4,0.913,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2016,26,17,9,0.654,0.752,0.536,0.952,
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2014,17,15,2,0.882,,,,n<20
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2013,15,13,2,0.867,,,,n<20
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2015,13,12,1,0.923,,,,n<20
+klebsiella_pneumoniae__cefoxitin,standart_yılı,genom_büyüklüğü,2018,11,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,yöntem,kural,broth_dilution,483,274,209,0.567,0.673,0.63,0.718,
+klebsiella_pneumoniae__cefoxitin,yöntem,kural,disk_diffusion,60,56,4,0.933,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,yöntem,kural,mic_unspecified,36,24,12,0.667,0.854,0.76,0.935,
+klebsiella_pneumoniae__cefoxitin,yöntem,genom_büyüklüğü,broth_dilution,483,274,209,0.567,0.63,0.579,0.678,
+klebsiella_pneumoniae__cefoxitin,yöntem,genom_büyüklüğü,disk_diffusion,60,56,4,0.933,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,yöntem,genom_büyüklüğü,mic_unspecified,36,24,12,0.667,0.837,0.684,0.961,
+klebsiella_pneumoniae__cefoxitin,standart,kural,CLSI,522,316,206,0.605,0.684,0.64,0.731,
+klebsiella_pneumoniae__cefoxitin,standart,kural,EUCAST,32,14,14,0.438,0.778,0.599,0.919,
+klebsiella_pneumoniae__cefoxitin,standart,kural,bilinmiyor,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,standart,genom_büyüklüğü,CLSI,522,316,206,0.605,0.657,0.601,0.698,
+klebsiella_pneumoniae__cefoxitin,standart,genom_büyüklüğü,EUCAST,32,14,14,0.438,0.687,0.493,0.869,
+klebsiella_pneumoniae__cefoxitin,standart,genom_büyüklüğü,bilinmiyor,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,ülke,kural,USA,345,192,153,0.557,0.609,0.555,0.668,
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Colombia,100,68,32,0.68,0.743,0.622,0.838,
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Saudi Arabia,46,42,4,0.913,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Vietnam,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Australia,18,1,1,0.056,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Ireland,16,7,7,0.438,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Thailand,12,4,4,0.333,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,kural,bilinmiyor,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Portugal,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Greece,3,3,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,kural,India,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,kural,Brazil,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,USA,345,192,153,0.557,0.598,0.537,0.652,
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Colombia,100,68,32,0.68,0.759,0.653,0.854,
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Saudi Arabia,46,42,4,0.913,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Vietnam,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Australia,18,1,1,0.056,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Ireland,16,7,7,0.438,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Thailand,12,4,4,0.333,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,bilinmiyor,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Portugal,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Greece,3,3,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,India,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,ülke,genom_büyüklüğü,Brazil,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,bilinmiyor,186,101,85,0.543,0.836,0.783,0.888,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2014.0,137,88,49,0.642,0.546,0.44,0.644,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2013.0,94,67,27,0.713,0.694,0.553,0.802,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2015.0,74,43,31,0.581,0.565,0.449,0.686,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2012.0,51,27,24,0.529,0.438,0.284,0.589,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2016.0,20,13,7,0.65,0.951,0.852,1.0,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2017.0,13,13,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2011.0,3,1,1,0.333,,,,n<20
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,kural,2021.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,bilinmiyor,186,101,85,0.543,0.724,0.647,0.794,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2014.0,137,88,49,0.642,0.643,0.536,0.737,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2013.0,94,67,27,0.713,0.634,0.492,0.774,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2015.0,74,43,31,0.581,0.623,0.496,0.746,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2012.0,51,27,24,0.529,0.466,0.303,0.611,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2016.0,20,13,7,0.65,0.912,0.679,1.0,
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2017.0,13,13,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2011.0,3,1,1,0.333,,,,n<20
+klebsiella_pneumoniae__cefoxitin,toplama_yılı,genom_büyüklüğü,2021.0,1,1,0,1.0,,,,tek sınıflı

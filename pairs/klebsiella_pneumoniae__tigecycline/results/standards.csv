@@ -1,0 +1,89 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__tigecycline,standart_ham,kural,bilinmiyor,155,22,22,0.142,0.513,0.382,0.639,
+klebsiella_pneumoniae__tigecycline,standart_ham,kural,CLSI,101,11,11,0.109,0.59,0.425,0.761,
+klebsiella_pneumoniae__tigecycline,standart_ham,kural,EUCAST,48,23,23,0.479,0.557,0.396,0.718,
+klebsiella_pneumoniae__tigecycline,standart_ham,genom_büyüklüğü,bilinmiyor,155,22,22,0.142,0.642,0.514,0.764,
+klebsiella_pneumoniae__tigecycline,standart_ham,genom_büyüklüğü,CLSI,101,11,11,0.109,0.598,0.401,0.779,
+klebsiella_pneumoniae__tigecycline,standart_ham,genom_büyüklüğü,EUCAST,48,23,23,0.479,0.473,0.298,0.653,
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,bilinmiyor,103,22,22,0.214,0.419,0.297,0.547,
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,2022,87,1,1,0.011,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,2020,59,15,15,0.254,0.62,0.482,0.756,
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,2024,33,7,7,0.212,0.544,0.327,0.776,
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,2016,21,10,10,0.476,0.518,0.315,0.752,
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,bilinmiyor,103,22,22,0.214,0.571,0.427,0.687,
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,2022,87,1,1,0.011,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,2020,59,15,15,0.254,0.785,0.609,0.914,
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,2024,33,7,7,0.212,0.764,0.488,0.944,
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,2016,21,10,10,0.476,0.3,0.126,0.571,
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,yöntem,kural,broth_dilution,212,54,54,0.255,0.482,0.412,0.557,
+klebsiella_pneumoniae__tigecycline,yöntem,kural,bilinmiyor,87,1,1,0.011,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,yöntem,kural,disk_diffusion,5,1,1,0.2,,,,n<20
+klebsiella_pneumoniae__tigecycline,yöntem,genom_büyüklüğü,broth_dilution,212,54,54,0.255,0.632,0.563,0.714,
+klebsiella_pneumoniae__tigecycline,yöntem,genom_büyüklüğü,bilinmiyor,87,1,1,0.011,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,yöntem,genom_büyüklüğü,disk_diffusion,5,1,1,0.2,,,,n<20
+klebsiella_pneumoniae__tigecycline,standart,kural,bilinmiyor,155,22,22,0.142,0.513,0.382,0.639,
+klebsiella_pneumoniae__tigecycline,standart,kural,CLSI,101,11,11,0.109,0.59,0.425,0.761,
+klebsiella_pneumoniae__tigecycline,standart,kural,EUCAST,48,23,23,0.479,0.557,0.396,0.718,
+klebsiella_pneumoniae__tigecycline,standart,genom_büyüklüğü,bilinmiyor,155,22,22,0.142,0.642,0.514,0.764,
+klebsiella_pneumoniae__tigecycline,standart,genom_büyüklüğü,CLSI,101,11,11,0.109,0.598,0.401,0.779,
+klebsiella_pneumoniae__tigecycline,standart,genom_büyüklüğü,EUCAST,48,23,23,0.479,0.473,0.298,0.653,
+klebsiella_pneumoniae__tigecycline,ülke,kural,USA,104,1,1,0.01,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,ülke,kural,Saudi Arabia,65,27,27,0.415,0.459,0.325,0.585,
+klebsiella_pneumoniae__tigecycline,ülke,kural,Colombia,39,3,3,0.077,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,ülke,kural,Italy,28,13,13,0.464,0.574,0.409,0.764,
+klebsiella_pneumoniae__tigecycline,ülke,kural,Ireland,16,10,6,0.625,,,,n<20
+klebsiella_pneumoniae__tigecycline,ülke,kural,Barbados,9,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Saint Kitts,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,bilinmiyor,7,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Dominica,5,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Pakistan,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Trinidad,4,1,1,0.25,,,,n<20
+klebsiella_pneumoniae__tigecycline,ülke,kural,Thailand,3,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Saint Lucia,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Greece,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Belize,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Sweden,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,kural,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,USA,104,1,1,0.01,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Saudi Arabia,65,27,27,0.415,0.639,0.495,0.779,
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Colombia,39,3,3,0.077,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Italy,28,13,13,0.464,0.39,0.179,0.615,
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Ireland,16,10,6,0.625,,,,n<20
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Barbados,9,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Saint Kitts,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,bilinmiyor,7,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Dominica,5,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Pakistan,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Trinidad,4,1,1,0.25,,,,n<20
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Thailand,3,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Saint Lucia,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Greece,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Belize,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Sweden,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,bilinmiyor,190,54,54,0.284,0.495,0.416,0.576,
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2014.0,42,1,1,0.024,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2015.0,29,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2013.0,22,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2016.0,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2011.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2012.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,2023.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,bilinmiyor,190,54,54,0.284,0.638,0.562,0.718,
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2014.0,42,1,1,0.024,,,,azınlık<5
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2015.0,29,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2013.0,22,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2016.0,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2011.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2012.0,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,2023.0,1,1,0,1.0,,,,tek sınıflı

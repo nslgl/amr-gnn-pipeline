@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+klebsiella_pneumoniae__ampicillin_sulbactam,standart_ham,kural,0.033,2,0.015,0.0796
+klebsiella_pneumoniae__ampicillin_sulbactam,standart_ham,genom_büyüklüğü,0.023,2,0.036,0.6095
+klebsiella_pneumoniae__ampicillin_sulbactam,standart_yılı,kural,0.039,3,0.022,0.0884
+klebsiella_pneumoniae__ampicillin_sulbactam,standart_yılı,genom_büyüklüğü,0.097,3,0.054,0.0863
+klebsiella_pneumoniae__ampicillin_sulbactam,yöntem,kural,,1,,
+klebsiella_pneumoniae__ampicillin_sulbactam,yöntem,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__ampicillin_sulbactam,standart,kural,0.033,2,0.015,0.0796
+klebsiella_pneumoniae__ampicillin_sulbactam,standart,genom_büyüklüğü,0.023,2,0.036,0.6095
+klebsiella_pneumoniae__ampicillin_sulbactam,ülke,kural,0.02,2,0.016,0.296
+klebsiella_pneumoniae__ampicillin_sulbactam,ülke,genom_büyüklüğü,0.083,2,0.038,0.0919
+klebsiella_pneumoniae__ampicillin_sulbactam,toplama_yılı,kural,,1,,
+klebsiella_pneumoniae__ampicillin_sulbactam,toplama_yılı,genom_büyüklüğü,,1,,

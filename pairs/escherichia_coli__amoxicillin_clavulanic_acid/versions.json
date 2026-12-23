@@ -1,0 +1,40 @@
+{
+  "pair": "escherichia_coli__amoxicillin_clavulanic_acid",
+  "species": "escherichia_coli",
+  "n_genomes": 385,
+  "built_at": "2026-12-04T13:18:36Z",
+  "tools": {
+    "amrfinder": "4.2.7",
+    "amrfinder_db": "Software directory: '/kaggle/working/env/bin/' Software version: 4.2.7 Database directory: '/kaggle/working/env/share/amrfinderplus/data/2026-10-29.1' Database version: 2026-10-29.1 Running: amrfinder",
+    "tbprofiler": "tb-profiler version 6.7.0",
+    "panaroo": "panaroo 1.8.1"
+  },
+  "resistome_levels": {
+    "gene": 250,
+    "class": 44,
+    "class_other": 24
+  },
+  "resistome": {
+    "tool": "amrfinder",
+    "n_features": 353,
+    "organism": "Escherichia",
+    "n_hits": 11871,
+    "type_counts": {
+      "VIRULENCE": 5527,
+      "AMR": 4196,
+      "STRESS": 2148
+    }
+  },
+  "n_complete": 385,
+  "pgfam": {
+    "kaynak": "BV-BRC genome_feature.pgfam_id",
+    "n_genom": 385,
+    "n_aile_toplam": 18519,
+    "n_aile_degisken": 15835
+  },
+  "kmer": {
+    "k": 10,
+    "n_canonical": 524800,
+    "n_variable": 524735
+  }
+}

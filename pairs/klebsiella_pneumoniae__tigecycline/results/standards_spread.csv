@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+klebsiella_pneumoniae__tigecycline,standart_ham,kural,0.035,3,0.051,0.688
+klebsiella_pneumoniae__tigecycline,standart_ham,genom_büyüklüğü,0.059,3,0.049,0.342
+klebsiella_pneumoniae__tigecycline,standart_yılı,kural,0.086,4,0.067,0.24
+klebsiella_pneumoniae__tigecycline,standart_yılı,genom_büyüklüğü,0.147,4,0.067,0.014
+klebsiella_pneumoniae__tigecycline,yöntem,kural,,1,,
+klebsiella_pneumoniae__tigecycline,yöntem,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__tigecycline,standart,kural,0.035,3,0.051,0.688
+klebsiella_pneumoniae__tigecycline,standart,genom_büyüklüğü,0.059,3,0.049,0.342
+klebsiella_pneumoniae__tigecycline,ülke,kural,0.053,2,0.07,0.658
+klebsiella_pneumoniae__tigecycline,ülke,genom_büyüklüğü,0.115,2,0.066,0.062
+klebsiella_pneumoniae__tigecycline,toplama_yılı,kural,,1,,
+klebsiella_pneumoniae__tigecycline,toplama_yılı,genom_büyüklüğü,,1,,

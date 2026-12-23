@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,boş_ort,p
+klebsiella_pneumoniae__amikacin,standart_ham,kural,0.069,4,0.03,0.004
+klebsiella_pneumoniae__amikacin,standart_ham,genom_büyüklüğü,0.041,4,0.032,0.2
+klebsiella_pneumoniae__amikacin,standart_yılı,kural,0.053,5,0.037,0.118
+klebsiella_pneumoniae__amikacin,standart_yılı,genom_büyüklüğü,0.027,5,0.038,0.776
+klebsiella_pneumoniae__amikacin,yöntem,kural,0.089,3,0.025,0.0
+klebsiella_pneumoniae__amikacin,yöntem,genom_büyüklüğü,0.055,3,0.024,0.016
+klebsiella_pneumoniae__amikacin,standart,kural,0.043,3,0.024,0.084
+klebsiella_pneumoniae__amikacin,standart,genom_büyüklüğü,0.036,3,0.025,0.176
+klebsiella_pneumoniae__amikacin,ülke,kural,0.065,5,0.039,0.052
+klebsiella_pneumoniae__amikacin,ülke,genom_büyüklüğü,0.085,5,0.041,0.002
+klebsiella_pneumoniae__amikacin,toplama_yılı,kural,0.052,6,0.04,0.194
+klebsiella_pneumoniae__amikacin,toplama_yılı,genom_büyüklüğü,0.065,6,0.041,0.056

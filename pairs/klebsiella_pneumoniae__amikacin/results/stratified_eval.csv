@@ -1,0 +1,231 @@
+pair,bölme,model,kırılım,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_ham,CLSI,477,112,112,0.235,0.904,0.873,0.934,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_ham,bilinmiyor,101,40,40,0.396,0.816,0.717,0.911,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_ham,clsi,74,6,6,0.081,0.912,0.822,0.986,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_ham,EUCAST,64,27,27,0.422,0.904,0.823,0.976,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2017,243,23,23,0.095,0.902,0.815,0.963,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,bilinmiyor,177,68,68,0.384,0.845,0.778,0.9,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2020,158,22,22,0.139,0.87,0.811,0.924,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2024,41,32,9,0.78,0.934,0.837,1.0,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2014,22,7,7,0.318,0.743,0.455,1.0,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,yöntem,broth_dilution,578,132,132,0.228,0.9,0.869,0.931,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,yöntem,disk_diffusion,101,52,49,0.515,0.786,0.691,0.881,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,yöntem,mic_unspecified,43,5,5,0.116,0.847,0.713,0.942,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart,CLSI,551,118,118,0.214,0.901,0.871,0.929,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart,bilinmiyor,101,40,40,0.396,0.816,0.717,0.911,
+klebsiella_pneumoniae__amikacin,st,logreg/amr_class,standart,EUCAST,71,31,31,0.437,0.877,0.787,0.948,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_ham,CLSI,477,112,112,0.235,0.914,0.884,0.937,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_ham,bilinmiyor,101,40,40,0.396,0.834,0.758,0.911,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_ham,clsi,74,6,6,0.081,0.816,0.674,0.927,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_ham,EUCAST,64,27,27,0.422,0.919,0.842,0.976,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2017,243,23,23,0.095,0.953,0.917,0.982,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,bilinmiyor,177,68,68,0.384,0.85,0.793,0.904,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2020,158,22,22,0.139,0.896,0.838,0.945,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2024,41,32,9,0.78,0.858,0.694,0.975,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2014,22,7,7,0.318,0.848,0.663,0.973,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,yöntem,broth_dilution,578,132,132,0.228,0.899,0.868,0.925,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,yöntem,disk_diffusion,101,52,49,0.515,0.81,0.728,0.89,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,yöntem,mic_unspecified,43,5,5,0.116,0.784,0.569,0.954,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart,CLSI,551,118,118,0.214,0.902,0.874,0.926,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart,bilinmiyor,101,40,40,0.396,0.834,0.758,0.911,
+klebsiella_pneumoniae__amikacin,st,hgb/amr_gene,standart,EUCAST,71,31,31,0.437,0.893,0.799,0.956,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_ham,CLSI,477,112,112,0.235,0.939,0.917,0.958,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_ham,bilinmiyor,101,40,40,0.396,0.815,0.719,0.901,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_ham,clsi,74,6,6,0.081,0.89,0.788,0.972,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_ham,EUCAST,64,27,27,0.422,0.876,0.768,0.95,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2017,243,23,23,0.095,0.977,0.958,0.991,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,bilinmiyor,177,68,68,0.384,0.844,0.782,0.899,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2020,158,22,22,0.139,0.856,0.783,0.924,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2024,41,32,9,0.78,0.889,0.77,0.975,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2014,22,7,7,0.318,0.895,0.732,0.996,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,yöntem,broth_dilution,578,132,132,0.228,0.922,0.898,0.943,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,yöntem,disk_diffusion,101,52,49,0.515,0.801,0.707,0.885,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,yöntem,mic_unspecified,43,5,5,0.116,0.884,0.738,1.0,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart,CLSI,551,118,118,0.214,0.933,0.913,0.952,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart,bilinmiyor,101,40,40,0.396,0.815,0.719,0.901,
+klebsiella_pneumoniae__amikacin,st,hgb/pgfam,standart,EUCAST,71,31,31,0.437,0.845,0.754,0.926,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_ham,CLSI,477,112,112,0.235,0.925,0.899,0.948,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_ham,bilinmiyor,101,40,40,0.396,0.832,0.744,0.911,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_ham,clsi,74,6,6,0.081,0.907,0.798,0.991,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_ham,EUCAST,64,27,27,0.422,0.843,0.744,0.935,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2017,243,23,23,0.095,0.977,0.957,0.991,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,bilinmiyor,177,68,68,0.384,0.849,0.788,0.902,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2020,158,22,22,0.139,0.857,0.779,0.925,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2024,41,32,9,0.78,0.819,0.653,0.944,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2014,22,7,7,0.318,0.924,0.779,1.0,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,yöntem,broth_dilution,578,132,132,0.228,0.908,0.885,0.934,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,yöntem,disk_diffusion,101,52,49,0.515,0.81,0.723,0.89,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,yöntem,mic_unspecified,43,5,5,0.116,0.784,0.571,0.976,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart,CLSI,551,118,118,0.214,0.921,0.894,0.946,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart,bilinmiyor,101,40,40,0.396,0.832,0.744,0.911,
+klebsiella_pneumoniae__amikacin,st,logreg/pgfam,standart,EUCAST,71,31,31,0.437,0.809,0.696,0.894,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_ham,CLSI,477,112,112,0.235,0.76,0.712,0.8,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_ham,bilinmiyor,101,40,40,0.396,0.677,0.579,0.768,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_ham,clsi,74,6,6,0.081,0.936,0.883,0.986,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_ham,EUCAST,64,27,27,0.422,0.678,0.56,0.798,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2017,243,23,23,0.095,0.738,0.623,0.82,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,bilinmiyor,177,68,68,0.384,0.76,0.698,0.823,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2020,158,22,22,0.139,0.741,0.644,0.83,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2024,41,32,9,0.78,0.743,0.522,0.927,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2014,22,7,7,0.318,0.457,0.206,0.74,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,yöntem,broth_dilution,578,132,132,0.228,0.806,0.77,0.843,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,yöntem,disk_diffusion,101,52,49,0.515,0.557,0.45,0.652,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,yöntem,mic_unspecified,43,5,5,0.116,0.868,0.727,0.988,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart,CLSI,551,118,118,0.214,0.775,0.731,0.814,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart,bilinmiyor,101,40,40,0.396,0.677,0.579,0.768,
+klebsiella_pneumoniae__amikacin,st,rule_broad/amr_class,standart,EUCAST,71,31,31,0.437,0.669,0.543,0.777,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_ham,CLSI,477,112,112,0.235,0.919,0.887,0.945,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_ham,bilinmiyor,101,40,40,0.396,0.841,0.755,0.925,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_ham,clsi,74,6,6,0.081,0.919,0.84,0.995,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_ham,EUCAST,64,27,27,0.422,0.912,0.829,0.977,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2017,243,23,23,0.095,0.909,0.83,0.965,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,bilinmiyor,177,68,68,0.384,0.861,0.8,0.911,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2020,158,22,22,0.139,0.895,0.836,0.938,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2024,41,32,9,0.78,0.948,0.873,1.0,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2014,22,7,7,0.318,0.8,0.564,1.0,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,yöntem,broth_dilution,578,132,132,0.228,0.916,0.887,0.943,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,yöntem,disk_diffusion,101,52,49,0.515,0.797,0.712,0.884,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,yöntem,mic_unspecified,43,5,5,0.116,0.832,0.689,0.932,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart,CLSI,551,118,118,0.214,0.919,0.891,0.942,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart,bilinmiyor,101,40,40,0.396,0.841,0.755,0.925,
+klebsiella_pneumoniae__amikacin,random,logreg/amr_class,standart,EUCAST,71,31,31,0.437,0.883,0.795,0.955,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_ham,CLSI,477,112,112,0.235,0.956,0.933,0.973,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_ham,bilinmiyor,101,40,40,0.396,0.892,0.83,0.951,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_ham,clsi,74,6,6,0.081,0.814,0.622,0.963,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_ham,EUCAST,64,27,27,0.422,0.942,0.882,0.998,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2017,243,23,23,0.095,0.975,0.954,0.99,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,bilinmiyor,177,68,68,0.384,0.898,0.843,0.939,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2020,158,22,22,0.139,0.923,0.844,0.98,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2024,41,32,9,0.78,0.934,0.855,0.997,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2014,22,7,7,0.318,0.895,0.719,1.0,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,yöntem,broth_dilution,578,132,132,0.228,0.945,0.922,0.966,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,yöntem,disk_diffusion,101,52,49,0.515,0.862,0.795,0.926,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,yöntem,mic_unspecified,43,5,5,0.116,0.905,0.741,1.0,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart,CLSI,551,118,118,0.214,0.948,0.924,0.966,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart,bilinmiyor,101,40,40,0.396,0.892,0.83,0.951,
+klebsiella_pneumoniae__amikacin,random,hgb/amr_gene,standart,EUCAST,71,31,31,0.437,0.922,0.84,0.983,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_ham,CLSI,477,112,112,0.235,0.972,0.959,0.985,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_ham,bilinmiyor,101,40,40,0.396,0.908,0.849,0.961,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_ham,clsi,74,6,6,0.081,0.86,0.705,0.986,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_ham,EUCAST,64,27,27,0.422,0.906,0.81,0.978,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2017,243,23,23,0.095,0.987,0.973,0.997,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,bilinmiyor,177,68,68,0.384,0.904,0.85,0.947,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2020,158,22,22,0.139,0.928,0.864,0.981,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2024,41,32,9,0.78,0.965,0.9,1.0,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2014,22,7,7,0.318,0.943,0.826,1.0,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,yöntem,broth_dilution,578,132,132,0.228,0.958,0.942,0.972,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,yöntem,disk_diffusion,101,52,49,0.515,0.897,0.831,0.952,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,yöntem,mic_unspecified,43,5,5,0.116,0.942,0.84,1.0,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart,CLSI,551,118,118,0.214,0.966,0.949,0.978,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart,bilinmiyor,101,40,40,0.396,0.908,0.849,0.961,
+klebsiella_pneumoniae__amikacin,random,hgb/pgfam,standart,EUCAST,71,31,31,0.437,0.89,0.8,0.957,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_ham,CLSI,477,112,112,0.235,0.957,0.936,0.975,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_ham,bilinmiyor,101,40,40,0.396,0.88,0.807,0.939,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_ham,clsi,74,6,6,0.081,0.917,0.797,1.0,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_ham,EUCAST,64,27,27,0.422,0.861,0.755,0.944,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2017,243,23,23,0.095,0.982,0.966,0.995,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,bilinmiyor,177,68,68,0.384,0.876,0.814,0.922,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2020,158,22,22,0.139,0.939,0.888,0.984,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2024,41,32,9,0.78,0.951,0.87,1.0,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2014,22,7,7,0.318,0.971,0.891,1.0,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,yöntem,broth_dilution,578,132,132,0.228,0.939,0.917,0.958,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,yöntem,disk_diffusion,101,52,49,0.515,0.897,0.829,0.952,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,yöntem,mic_unspecified,43,5,5,0.116,0.905,0.8,0.981,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart,CLSI,551,118,118,0.214,0.955,0.93,0.974,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart,bilinmiyor,101,40,40,0.396,0.88,0.807,0.939,
+klebsiella_pneumoniae__amikacin,random,logreg/pgfam,standart,EUCAST,71,31,31,0.437,0.837,0.738,0.925,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_ham,CLSI,477,112,112,0.235,0.76,0.712,0.8,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_ham,bilinmiyor,101,40,40,0.396,0.677,0.579,0.768,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_ham,clsi,74,6,6,0.081,0.936,0.883,0.986,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_ham,EUCAST,64,27,27,0.422,0.678,0.56,0.798,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_ham,eucast,7,4,3,0.571,,,,n<20
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2017,243,23,23,0.095,0.738,0.623,0.82,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,bilinmiyor,177,68,68,0.384,0.76,0.698,0.823,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2020,158,22,22,0.139,0.741,0.644,0.83,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2024,41,32,9,0.78,0.743,0.522,0.927,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2014,22,7,7,0.318,0.457,0.206,0.74,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2016,19,11,8,0.579,,,,n<20
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2018,18,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2012,15,6,6,0.4,,,,n<20
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2013,15,9,6,0.6,,,,n<20
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2015,14,11,3,0.786,,,,n<20
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart_yılı,2023,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,yöntem,broth_dilution,578,132,132,0.228,0.806,0.77,0.843,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,yöntem,disk_diffusion,101,52,49,0.515,0.557,0.45,0.652,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,yöntem,mic_unspecified,43,5,5,0.116,0.868,0.727,0.988,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,yöntem,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart,CLSI,551,118,118,0.214,0.775,0.731,0.814,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart,bilinmiyor,101,40,40,0.396,0.677,0.579,0.768,
+klebsiella_pneumoniae__amikacin,random,rule_broad/amr_class,standart,EUCAST,71,31,31,0.437,0.669,0.543,0.777,

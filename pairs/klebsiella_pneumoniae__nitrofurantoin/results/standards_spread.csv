@@ -1,0 +1,13 @@
+pair,kırılım,skor,yayılım,n_katman,p,boş_ort
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,kural,,1,,
+klebsiella_pneumoniae__nitrofurantoin,standart_ham,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,kural,0.101,2,0.2576,0.07
+klebsiella_pneumoniae__nitrofurantoin,standart_yılı,genom_büyüklüğü,0.085,2,0.2751,0.06
+klebsiella_pneumoniae__nitrofurantoin,yöntem,kural,,1,,
+klebsiella_pneumoniae__nitrofurantoin,yöntem,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__nitrofurantoin,standart,kural,,1,,
+klebsiella_pneumoniae__nitrofurantoin,standart,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__nitrofurantoin,ülke,kural,,1,,
+klebsiella_pneumoniae__nitrofurantoin,ülke,genom_büyüklüğü,,1,,
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,kural,,1,,
+klebsiella_pneumoniae__nitrofurantoin,toplama_yılı,genom_büyüklüğü,,1,,

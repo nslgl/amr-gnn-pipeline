@@ -1,0 +1,40 @@
+{
+  "pair": "klebsiella_pneumoniae__nitrofurantoin",
+  "species": "klebsiella_pneumoniae",
+  "n_genomes": 214,
+  "built_at": "2026-12-04T13:22:08Z",
+  "tools": {
+    "amrfinder": "4.2.7",
+    "amrfinder_db": "Software directory: '/kaggle/working/env/bin/' Software version: 4.2.7 Database directory: '/kaggle/working/env/share/amrfinderplus/data/2026-10-29.1' Database version: 2026-10-29.1 Running: amrfinder",
+    "tbprofiler": "tb-profiler version 6.7.0",
+    "panaroo": "panaroo 1.8.1"
+  },
+  "resistome_levels": {
+    "gene": 184,
+    "class": 38,
+    "class_other": 11
+  },
+  "resistome": {
+    "tool": "amrfinder",
+    "n_features": 272,
+    "organism": "Klebsiella_pneumoniae",
+    "n_hits": 7542,
+    "type_counts": {
+      "AMR": 3661,
+      "STRESS": 3520,
+      "VIRULENCE": 361
+    }
+  },
+  "n_complete": 214,
+  "pgfam": {
+    "kaynak": "BV-BRC genome_feature.pgfam_id",
+    "n_genom": 214,
+    "n_aile_toplam": 13969,
+    "n_aile_degisken": 10733
+  },
+  "kmer": {
+    "k": 10,
+    "n_canonical": 524800,
+    "n_variable": 524608
+  }
+}

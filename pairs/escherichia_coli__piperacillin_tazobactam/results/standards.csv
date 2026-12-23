@@ -1,0 +1,89 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+escherichia_coli__piperacillin_tazobactam,standart_ham,kural,EUCAST,366,39,39,0.107,0.578,0.502,0.662,
+escherichia_coli__piperacillin_tazobactam,standart_ham,kural,bilinmiyor,337,13,13,0.039,0.555,0.418,0.68,
+escherichia_coli__piperacillin_tazobactam,standart_ham,kural,CLSI,36,4,4,0.111,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,standart_ham,kural,clsi,7,2,2,0.286,,,,n<20
+escherichia_coli__piperacillin_tazobactam,standart_ham,kural,eucast,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,EUCAST,366,39,39,0.107,0.408,0.303,0.508,
+escherichia_coli__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,bilinmiyor,337,13,13,0.039,0.74,0.636,0.834,
+escherichia_coli__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,CLSI,36,4,4,0.111,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,clsi,7,2,2,0.286,,,,n<20
+escherichia_coli__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,eucast,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_yılı,kural,bilinmiyor,702,33,33,0.047,0.602,0.515,0.679,
+escherichia_coli__piperacillin_tazobactam,standart_yılı,kural,2016,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_yılı,kural,2018,14,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_yılı,kural,2020,7,2,2,0.286,,,,n<20
+escherichia_coli__piperacillin_tazobactam,standart_yılı,kural,2015,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,bilinmiyor,702,33,33,0.047,0.611,0.513,0.704,
+escherichia_coli__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2016,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2018,14,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2020,7,2,2,0.286,,,,n<20
+escherichia_coli__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2015,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,yöntem,kural,disk_diffusion,375,4,4,0.011,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,yöntem,kural,broth_dilution,246,45,45,0.183,0.522,0.448,0.595,
+escherichia_coli__piperacillin_tazobactam,yöntem,kural,agar_dilution,128,9,9,0.07,0.58,0.387,0.775,
+escherichia_coli__piperacillin_tazobactam,yöntem,genom_büyüklüğü,disk_diffusion,375,4,4,0.011,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,yöntem,genom_büyüklüğü,broth_dilution,246,45,45,0.183,0.481,0.39,0.567,
+escherichia_coli__piperacillin_tazobactam,yöntem,genom_büyüklüğü,agar_dilution,128,9,9,0.07,0.768,0.601,0.89,
+escherichia_coli__piperacillin_tazobactam,standart,kural,EUCAST,369,39,39,0.106,0.577,0.497,0.659,
+escherichia_coli__piperacillin_tazobactam,standart,kural,bilinmiyor,337,13,13,0.039,0.555,0.418,0.68,
+escherichia_coli__piperacillin_tazobactam,standart,kural,CLSI,43,6,6,0.14,0.617,0.391,0.865,
+escherichia_coli__piperacillin_tazobactam,standart,genom_büyüklüğü,EUCAST,369,39,39,0.106,0.412,0.308,0.507,
+escherichia_coli__piperacillin_tazobactam,standart,genom_büyüklüğü,bilinmiyor,337,13,13,0.039,0.74,0.636,0.834,
+escherichia_coli__piperacillin_tazobactam,standart,genom_büyüklüğü,CLSI,43,6,6,0.14,0.703,0.476,0.885,
+escherichia_coli__piperacillin_tazobactam,ülke,kural,Norway,360,3,3,0.008,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,ülke,kural,United Kingdom,180,13,13,0.072,0.512,0.361,0.653,
+escherichia_coli__piperacillin_tazobactam,ülke,kural,England,125,10,10,0.08,0.521,0.361,0.656,
+escherichia_coli__piperacillin_tazobactam,ülke,kural,USA,27,5,5,0.185,0.591,0.351,0.819,
+escherichia_coli__piperacillin_tazobactam,ülke,kural,Ireland,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,kural,Thailand,15,3,3,0.2,,,,n<20
+escherichia_coli__piperacillin_tazobactam,ülke,kural,Pakistan,14,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,kural,Singapore,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,kural,Hong Kong,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,kural,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,Norway,360,3,3,0.008,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,United Kingdom,180,13,13,0.072,0.737,0.609,0.854,
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,England,125,10,10,0.08,0.565,0.411,0.723,
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,USA,27,5,5,0.185,0.627,0.377,0.851,
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,Ireland,23,23,0,1.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,Thailand,15,3,3,0.2,,,,n<20
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,Pakistan,14,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,Singapore,3,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,Hong Kong,1,1,0,1.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,ülke,genom_büyüklüğü,bilinmiyor,1,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,bilinmiyor,149,33,33,0.221,0.519,0.427,0.603,
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2015.0,66,6,6,0.091,0.889,0.803,0.957,
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2010.0,52,1,1,0.019,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2016.0,48,1,1,0.021,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2012.0,45,1,1,0.022,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2011.0,43,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2009.0,41,4,4,0.098,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2008.0,37,3,3,0.081,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2007.0,35,2,2,0.057,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2017.0,35,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2005.0,35,1,1,0.029,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2014.0,34,4,4,0.118,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2013.0,29,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2003.0,26,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2004.0,26,1,1,0.038,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2002.0,24,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2006.0,18,1,1,0.056,,,,n<20
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,kural,2001.0,6,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,bilinmiyor,149,33,33,0.221,0.458,0.343,0.549,
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2015.0,66,6,6,0.091,0.306,0.051,0.579,
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2010.0,52,1,1,0.019,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2016.0,48,1,1,0.021,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2012.0,45,1,1,0.022,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2011.0,43,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2009.0,41,4,4,0.098,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2008.0,37,3,3,0.081,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2007.0,35,2,2,0.057,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2017.0,35,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2005.0,35,1,1,0.029,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2014.0,34,4,4,0.118,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2013.0,29,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2003.0,26,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2004.0,26,1,1,0.038,,,,azınlık<5
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2002.0,24,0,0,0.0,,,,tek sınıflı
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2006.0,18,1,1,0.056,,,,n<20
+escherichia_coli__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2001.0,6,0,0,0.0,,,,tek sınıflı

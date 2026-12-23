@@ -1,0 +1,181 @@
+pair,bölme,model,kırılım,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_ham,CLSI,355,235,120,0.662,0.922,0.896,0.947,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_ham,clsi,88,53,35,0.602,0.991,0.976,0.999,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_ham,bilinmiyor,69,37,32,0.536,0.949,0.897,0.992,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,2017,225,150,75,0.667,0.873,0.824,0.914,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,bilinmiyor,138,83,55,0.601,0.96,0.93,0.987,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,2020,101,58,43,0.574,0.981,0.959,0.995,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,yöntem,broth_dilution,527,354,173,0.672,0.934,0.913,0.953,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart,CLSI,443,288,155,0.65,0.94,0.92,0.959,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart,bilinmiyor,69,37,32,0.536,0.949,0.897,0.992,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/amr_class,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_ham,CLSI,355,235,120,0.662,0.898,0.868,0.927,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_ham,clsi,88,53,35,0.602,0.999,0.995,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_ham,bilinmiyor,69,37,32,0.536,0.922,0.856,0.977,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,2017,225,150,75,0.667,0.825,0.766,0.867,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,bilinmiyor,138,83,55,0.601,0.949,0.909,0.98,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,2020,101,58,43,0.574,0.99,0.976,0.999,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,yöntem,broth_dilution,527,354,173,0.672,0.919,0.899,0.942,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart,CLSI,443,288,155,0.65,0.927,0.905,0.95,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart,bilinmiyor,69,37,32,0.536,0.922,0.856,0.977,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/amr_gene,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_ham,CLSI,355,235,120,0.662,0.891,0.856,0.922,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_ham,clsi,88,53,35,0.602,0.99,0.974,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_ham,bilinmiyor,69,37,32,0.536,0.964,0.914,0.997,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,2017,225,150,75,0.667,0.828,0.776,0.879,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,bilinmiyor,138,83,55,0.601,0.965,0.933,0.99,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,2020,101,58,43,0.574,0.986,0.964,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,yöntem,broth_dilution,527,354,173,0.672,0.922,0.898,0.944,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart,CLSI,443,288,155,0.65,0.919,0.895,0.944,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart,bilinmiyor,69,37,32,0.536,0.964,0.914,0.997,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,hgb/pgfam,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_ham,CLSI,355,235,120,0.662,0.804,0.748,0.851,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_ham,clsi,88,53,35,0.602,0.97,0.925,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_ham,bilinmiyor,69,37,32,0.536,0.96,0.922,0.991,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,2017,225,150,75,0.667,0.734,0.667,0.804,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,bilinmiyor,138,83,55,0.601,0.923,0.868,0.967,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,2020,101,58,43,0.574,0.931,0.877,0.974,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,yöntem,broth_dilution,527,354,173,0.672,0.848,0.814,0.883,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart,CLSI,443,288,155,0.65,0.846,0.807,0.88,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart,bilinmiyor,69,37,32,0.536,0.96,0.922,0.991,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,logreg/pgfam,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_ham,CLSI,355,235,120,0.662,0.721,0.673,0.766,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_ham,clsi,88,53,35,0.602,0.943,0.903,0.981,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_ham,bilinmiyor,69,37,32,0.536,0.653,0.531,0.773,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,2017,225,150,75,0.667,0.672,0.603,0.735,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,bilinmiyor,138,83,55,0.601,0.684,0.597,0.751,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,2020,101,58,43,0.574,0.919,0.865,0.967,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,yöntem,broth_dilution,527,354,173,0.672,0.731,0.691,0.774,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart,CLSI,443,288,155,0.65,0.769,0.733,0.806,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart,bilinmiyor,69,37,32,0.536,0.653,0.531,0.773,
+klebsiella_pneumoniae__piperacillin_tazobactam,st,rule_broad/amr_class,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_ham,CLSI,355,235,120,0.662,0.927,0.902,0.951,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_ham,clsi,88,53,35,0.602,0.991,0.975,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_ham,bilinmiyor,69,37,32,0.536,0.954,0.905,0.994,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,2017,225,150,75,0.667,0.88,0.834,0.92,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,bilinmiyor,138,83,55,0.601,0.959,0.93,0.985,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,2020,101,58,43,0.574,0.982,0.961,0.996,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,yöntem,broth_dilution,527,354,173,0.672,0.938,0.915,0.958,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart,CLSI,443,288,155,0.65,0.943,0.923,0.961,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart,bilinmiyor,69,37,32,0.536,0.954,0.905,0.994,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/amr_class,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_ham,CLSI,355,235,120,0.662,0.934,0.907,0.961,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_ham,clsi,88,53,35,0.602,0.995,0.982,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_ham,bilinmiyor,69,37,32,0.536,0.921,0.856,0.978,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,2017,225,150,75,0.667,0.891,0.841,0.929,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,bilinmiyor,138,83,55,0.601,0.945,0.905,0.982,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,2020,101,58,43,0.574,0.98,0.954,0.997,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,yöntem,broth_dilution,527,354,173,0.672,0.94,0.918,0.96,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart,CLSI,443,288,155,0.65,0.948,0.927,0.967,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart,bilinmiyor,69,37,32,0.536,0.921,0.856,0.978,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/amr_gene,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_ham,CLSI,355,235,120,0.662,0.928,0.9,0.954,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_ham,clsi,88,53,35,0.602,0.988,0.966,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_ham,bilinmiyor,69,37,32,0.536,0.965,0.919,0.998,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,2017,225,150,75,0.667,0.885,0.835,0.931,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,bilinmiyor,138,83,55,0.601,0.964,0.933,0.991,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,2020,101,58,43,0.574,0.983,0.958,0.998,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,yöntem,broth_dilution,527,354,173,0.672,0.945,0.927,0.964,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart,CLSI,443,288,155,0.65,0.945,0.925,0.966,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart,bilinmiyor,69,37,32,0.536,0.965,0.919,0.998,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,hgb/pgfam,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_ham,CLSI,355,235,120,0.662,0.897,0.864,0.928,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_ham,clsi,88,53,35,0.602,0.964,0.912,0.997,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_ham,bilinmiyor,69,37,32,0.536,0.965,0.925,0.998,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,2017,225,150,75,0.667,0.859,0.803,0.907,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,bilinmiyor,138,83,55,0.601,0.94,0.894,0.975,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,2020,101,58,43,0.574,0.959,0.918,0.991,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,yöntem,broth_dilution,527,354,173,0.672,0.915,0.892,0.938,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart,CLSI,443,288,155,0.65,0.913,0.886,0.942,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart,bilinmiyor,69,37,32,0.536,0.965,0.925,0.998,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,logreg/pgfam,standart,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_ham,CLSI,355,235,120,0.662,0.721,0.673,0.766,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_ham,clsi,88,53,35,0.602,0.943,0.903,0.981,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_ham,bilinmiyor,69,37,32,0.536,0.653,0.531,0.773,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_ham,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,2017,225,150,75,0.667,0.672,0.603,0.735,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,bilinmiyor,138,83,55,0.601,0.684,0.597,0.751,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,2020,101,58,43,0.574,0.919,0.865,0.967,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart_yılı,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,yöntem,broth_dilution,527,354,173,0.672,0.731,0.691,0.774,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,yöntem,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,yöntem,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,yöntem,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart,CLSI,443,288,155,0.65,0.769,0.733,0.806,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart,bilinmiyor,69,37,32,0.536,0.653,0.531,0.773,
+klebsiella_pneumoniae__piperacillin_tazobactam,random,rule_broad/amr_class,standart,EUCAST,39,35,4,0.897,,,,azınlık<5

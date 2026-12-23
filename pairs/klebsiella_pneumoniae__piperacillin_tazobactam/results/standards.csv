@@ -1,0 +1,105 @@
+pair,kırılım,skor,katman,n,n_R,azınlık,R_oranı,auroc,ci_alt,ci_üst,not
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,kural,CLSI,355,235,120,0.662,0.721,0.673,0.766,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,kural,clsi,88,53,35,0.602,0.943,0.903,0.981,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,kural,bilinmiyor,69,37,32,0.536,0.653,0.531,0.773,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,kural,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,CLSI,355,235,120,0.662,0.636,0.58,0.692,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,clsi,88,53,35,0.602,0.72,0.606,0.837,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,bilinmiyor,69,37,32,0.536,0.755,0.636,0.866,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_ham,genom_büyüklüğü,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,2017,225,150,75,0.667,0.672,0.603,0.735,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,bilinmiyor,138,83,55,0.601,0.684,0.597,0.751,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,2020,101,58,43,0.574,0.919,0.865,0.967,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,kural,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2017,225,150,75,0.667,0.547,0.45,0.624,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,bilinmiyor,138,83,55,0.601,0.772,0.682,0.85,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2020,101,58,43,0.574,0.715,0.592,0.811,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2024,44,44,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2016,25,24,1,0.96,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2018,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,standart_yılı,genom_büyüklüğü,2023,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,kural,broth_dilution,527,354,173,0.672,0.731,0.691,0.774,
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,kural,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,kural,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,kural,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,genom_büyüklüğü,broth_dilution,527,354,173,0.672,0.667,0.621,0.718,
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,genom_büyüklüğü,mic_unspecified,17,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,genom_büyüklüğü,disk_diffusion,6,5,1,0.833,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,yöntem,genom_büyüklüğü,bilinmiyor,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,standart,kural,CLSI,443,288,155,0.65,0.769,0.733,0.806,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart,kural,bilinmiyor,69,37,32,0.536,0.653,0.531,0.773,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart,kural,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,standart,genom_büyüklüğü,CLSI,443,288,155,0.65,0.656,0.603,0.709,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart,genom_büyüklüğü,bilinmiyor,69,37,32,0.536,0.755,0.636,0.866,
+klebsiella_pneumoniae__piperacillin_tazobactam,standart,genom_büyüklüğü,EUCAST,39,35,4,0.897,,,,azınlık<5
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,USA,349,220,129,0.63,0.755,0.715,0.8,
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Saudi Arabia,80,80,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Australia,18,1,1,0.056,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Ireland,16,16,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Nigeria,13,5,5,0.385,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Thailand,9,5,4,0.556,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,bilinmiyor,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Barbados,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Saint Kitts,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Italy,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Pakistan,5,4,1,0.8,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Dominica,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Nepal,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Greece,3,3,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Trinidad,3,1,1,0.333,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Belize,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Saint Lucia,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Sweden,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Brazil,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,kural,China,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,USA,349,220,129,0.63,0.626,0.565,0.682,
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Saudi Arabia,80,80,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Australia,18,1,1,0.056,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Ireland,16,16,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Nigeria,13,5,5,0.385,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Thailand,9,5,4,0.556,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,bilinmiyor,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Barbados,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Saint Kitts,8,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Italy,8,8,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Pakistan,5,4,1,0.8,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Dominica,4,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Nepal,4,4,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Greece,3,3,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Trinidad,3,1,1,0.333,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Belize,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Saint Vincent,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Saint Lucia,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Haiti,2,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Bermuda,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Sweden,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Cayman Islands,1,0,0,0.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Brazil,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Honduras,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,Lebanon,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,ülke,genom_büyüklüğü,China,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,bilinmiyor,211,124,87,0.588,0.768,0.712,0.826,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2014.0,126,88,38,0.698,0.704,0.615,0.782,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2013.0,73,53,20,0.726,0.824,0.74,0.907,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2015.0,64,39,25,0.609,0.683,0.564,0.809,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2012.0,51,41,10,0.804,0.69,0.537,0.809,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2016.0,21,11,10,0.524,0.923,0.8,1.0,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2011.0,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,kural,2023.0,1,1,0,1.0,,,,tek sınıflı
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,bilinmiyor,211,124,87,0.588,0.759,0.688,0.82,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2014.0,126,88,38,0.698,0.69,0.592,0.787,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2013.0,73,53,20,0.726,0.565,0.422,0.71,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2015.0,64,39,25,0.609,0.626,0.479,0.767,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2012.0,51,41,10,0.804,0.461,0.289,0.629,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2016.0,21,11,10,0.524,0.836,0.64,0.976,
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2011.0,4,3,1,0.75,,,,n<20
+klebsiella_pneumoniae__piperacillin_tazobactam,toplama_yılı,genom_büyüklüğü,2023.0,1,1,0,1.0,,,,tek sınıflı
